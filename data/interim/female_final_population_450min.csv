@@ -1,0 +1,179 @@
+player_id,player_name,league_label,H1_minutes,H2_minutes,dominant_family_h1,dominant_family_h1_minutes,present_H1,present_H2,present_both_halves,clubs_H1,clubs_H2,club_change_H1_H2,only_one_half
+10379,Hasret Kayikci,Frauen-Bundesliga,962.8666666666667,807.1166666666667,AM,836.6333333333333,True,True,True,"('SC Freiburg',)","('SC Freiburg',)",False,False
+24396,Jovana Damnjanović,Frauen-Bundesliga,485.26666666666665,469.7,AM,316.7833333333333,True,True,True,"('Bayern München W',)","('Bayern München W',)",False,False
+32460,Karólína Lea Vilhjálmsdóttir,Frauen-Bundesliga,848.55,878.6833333333334,AM,413.85,True,True,True,"('TSV Bayer 04 Leverkusen',)","('TSV Bayer 04 Leverkusen',)",False,False
+47022,Laura Freigang,Frauen-Bundesliga,957.5666666666666,818.7833333333333,AM,802.7666666666667,True,True,True,"('Eintracht Frankfurt W',)","('Eintracht Frankfurt W',)",False,False
+321538,Natasha Kowalski,Frauen-Bundesliga,1007.3833333333333,894.7,AM,654.1166666666667,True,True,True,"('SGS Essen 19/68',)","('SGS Essen 19/68',)",False,False
+15178,Alexandra Popp,Frauen-Bundesliga,671.1833333333334,661.15,FW,443.85,True,True,True,"('VfL Wolfsburg WFC',)","('VfL Wolfsburg WFC',)",False,False
+325074,Alexandria Loy Hess,Frauen-Bundesliga,651.1833333333333,680.0166666666667,FW,391.21666666666664,True,True,True,"('Duisburg WFC',)","('Duisburg WFC',)",False,False
+135263,Alicia-Sophie Gudorf,Frauen-Bundesliga,725.1166666666667,695.9833333333333,FW,550.15,True,True,True,"('SC Freiburg',)","('SC Freiburg',)",False,False
+46953,Antonia-Johanna Halverkamps,Frauen-Bundesliga,938.9166666666666,571.4666666666667,FW,813.6833333333333,True,True,True,"('Duisburg WFC',)","('Duisburg WFC',)",False,False
+95784,Cora Zicai,Frauen-Bundesliga,643.9333333333334,551.25,FW,632.5333333333333,True,True,True,"('SC Freiburg',)","('SC Freiburg',)",False,False
+46878,Dóra Zeller,Frauen-Bundesliga,832.5,664.8833333333333,FW,654.85,True,True,True,"('Köln',)","('Köln',)",False,False
+46877,Ereleta Memeti,Frauen-Bundesliga,939.0666666666666,786.7833333333333,FW,906.4166666666666,True,True,True,"('Hoffenheim W',)","('Hoffenheim W',)",False,False
+15214,Ewa Pajor,Frauen-Bundesliga,925.5166666666667,561.2666666666667,FW,830.4666666666667,True,True,True,"('VfL Wolfsburg WFC',)","('VfL Wolfsburg WFC',)",False,False
+408990,Jill Janssens,Frauen-Bundesliga,602.3166666666667,512.4166666666666,FW,601.9666666666667,True,True,True,"('Hoffenheim W',)","('Hoffenheim W',)",False,False
+46987,Jule Brand,Frauen-Bundesliga,668.6333333333333,747.5,FW,527.1,True,True,True,"('VfL Wolfsburg WFC',)","('VfL Wolfsburg WFC',)",False,False
+25729,Klara Bühl,Frauen-Bundesliga,623.5666666666667,715.0666666666666,FW,561.1666666666667,True,True,True,"('Bayern München W',)","('Bayern München W',)",False,False
+47005,Lara Prašnikar,Frauen-Bundesliga,952.9833333333333,892.1333333333333,FW,792.6333333333333,True,True,True,"('Eintracht Frankfurt W',)","('Eintracht Frankfurt W',)",False,False
+98043,Laureta Elmazi,Frauen-Bundesliga,664.4166666666666,826.5,FW,537.0,True,True,True,"('SGS Essen 19/68',)","('SGS Essen 19/68',)",False,False
+25476,Lea Schüller,Frauen-Bundesliga,810.8,698.4833333333333,FW,810.8,True,True,True,"('Bayern München W',)","('Bayern München W',)",False,False
+408707,Lilli Purtscheller,Frauen-Bundesliga,894.4166666666666,891.7666666666667,FW,607.6833333333333,True,True,True,"('SGS Essen 19/68',)","('SGS Essen 19/68',)",False,False
+10258,Linda Dallmann,Frauen-Bundesliga,612.2166666666667,584.5666666666667,FW,503.93333333333334,True,True,True,"('Bayern München W',)","('Bayern München W',)",False,False
+32087,Lydia Andrade,Frauen-Bundesliga,689.5666666666667,650.3166666666666,FW,487.56666666666666,True,True,True,"('RB Leipzig W',)","('RB Leipzig W',)",False,False
+135624,Maja Sternad,Frauen-Bundesliga,764.95,660.45,FW,680.15,True,True,True,"('SV Werder Bremen',)","('SV Werder Bremen',)",False,False
+227469,Mara Alber,Frauen-Bundesliga,663.05,567.9833333333333,FW,603.2833333333333,True,True,True,"('Hoffenheim W',)","('Hoffenheim W',)",False,False
+219422,Marleen Schimmer,Frauen-Bundesliga,613.6666666666666,700.9833333333333,FW,613.6666666666666,True,True,True,"('Köln',)","('Köln',)",False,False
+409155,Marlene Müller,Frauen-Bundesliga,801.4,997.6666666666666,FW,493.58333333333337,True,True,True,"('RB Leipzig W',)","('RB Leipzig W',)",False,False
+408962,Medina Desic,Frauen-Bundesliga,691.2333333333333,830.0166666666667,FW,690.8166666666666,True,True,True,"('Nürnberg W',)","('Nürnberg W',)",False,False
+46549,Nicole Anyomi,Frauen-Bundesliga,711.1,702.0166666666667,FW,694.7166666666667,True,True,True,"('Eintracht Frankfurt W',)","('Eintracht Frankfurt W',)",False,False
+63424,Nikola Karczewska,Frauen-Bundesliga,729.2666666666667,600.4333333333334,FW,729.2666666666667,True,True,True,"('TSV Bayer 04 Leverkusen',)","('TSV Bayer 04 Leverkusen',)",False,False
+321541,Ramona Maier,Frauen-Bundesliga,1004.25,966.7333333333333,FW,997.7833333333333,True,True,True,"('SGS Essen 19/68',)","('SGS Essen 19/68',)",False,False
+46872,Sandra Starke,Frauen-Bundesliga,996.1333333333333,644.5333333333333,FW,473.1,True,True,True,"('RB Leipzig W',)","('RB Leipzig W',)",False,False
+46991,Sophie Weidauer,Frauen-Bundesliga,948.7833333333333,993.15,FW,837.2833333333333,True,True,True,"('SV Werder Bremen',)","('SV Werder Bremen',)",False,False
+409156,Vanessa Fudalla,Frauen-Bundesliga,951.8333333333334,1023.25,FW,437.95,True,True,True,"('RB Leipzig W',)","('RB Leipzig W',)",False,False
+408970,Vanessa Haim,Frauen-Bundesliga,569.7833333333333,623.4333333333333,FW,496.6666666666667,True,True,True,"('Nürnberg W',)","('Nürnberg W',)",False,False
+46941,Vivien Endemann,Frauen-Bundesliga,604.6666666666666,553.2166666666667,FW,516.6333333333333,True,True,True,"('VfL Wolfsburg WFC',)","('VfL Wolfsburg WFC',)",False,False
+10154,Amanda Sampedro Bustos,Liga F,918.5166666666667,1148.05,AM,396.26666666666665,True,True,True,"('Sevilla FC',)","('Sevilla FC',)",False,False
+128663,Cristina Librán,Liga F,746.4,1041.4666666666667,AM,454.70000000000005,True,True,True,"('Madrid CFF',)","('Madrid CFF',)",False,False
+25690,Francisca Alejandra Lara Lara,Liga F,913.2833333333333,454.31666666666666,AM,355.91666666666663,True,True,True,"('Villarreal',)","('Villarreal',)",False,False
+24366,Natasa Andonova,Liga F,824.5500000000001,1163.5,AM,643.5833333333334,True,True,True,"('Levante UD Femenino',)","('Levante UD Femenino',)",False,False
+50151,Alba María Redondo Ferrer,Liga F,1050.55,1068.8333333333333,FW,912.3833333333333,True,True,True,"('Levante UD Femenino',)","('Levante UD Femenino',)",False,False
+10143,Alexia Putellas Segura,Liga F,513.9833333333333,669.0833333333334,FW,410.7,True,True,True,"('Barcelona WFC',)","('Barcelona WFC',)",False,False
+50368,Amaiur Sarriegi,Liga F,501.98333333333335,826.4,FW,435.66666666666663,True,True,True,"('Real Sociedad de Fútbol',)","('Real Sociedad de Fútbol',)",False,False
+45288,Ana Marcos Moral,Liga F,752.9333333333334,1036.6666666666667,FW,684.6,True,True,True,"('Valencia CF',)","('Valencia CF',)",False,False
+410220,Andrea Abigail Álvarez Donis,Liga F,723.9166666666666,650.1666666666667,FW,721.2,True,True,True,"('SD Eibar',)","('SD Eibar',)",False,False
+92459,Ane Azkona Fuente,Liga F,1065.3333333333333,971.35,FW,751.4333333333333,True,True,True,"('Athletic Club Bilbao',)","('Athletic Club Bilbao',)",False,False
+50113,Ane Campos Andueza,Liga F,1228.5833333333333,1082.4166666666667,FW,1228.5833333333333,True,True,True,"('SD Eibar',)","('SD Eibar',)",False,False
+49991,Ange N'Guessan,Liga F,1111.6666666666667,965.0,FW,744.4833333333333,True,True,True,"('Costa Adeje Tenerife',)","('Costa Adeje Tenerife',)",False,False
+50020,Antionette Oyedupe Payne,Liga F,1206.4333333333334,1182.1666666666667,FW,724.0333333333333,True,True,True,"('Sevilla FC',)","('Sevilla FC',)",False,False
+50827,Ascensión Martínez Salinas,Liga F,975.5,823.3833333333333,FW,590.65,True,True,True,"('Valencia CF',)","('Valencia CF',)",False,False
+49913,Athenea del Castillo Belvide,Liga F,1058.8833333333334,1065.1333333333334,FW,773.9666666666667,True,True,True,"('Real Madrid CF W',)","('Real Madrid CF W',)",False,False
+409196,Carlota Suárez Crespo,Liga F,857.3333333333334,585.7333333333333,FW,841.6166666666667,True,True,True,"('Granada W',)","('Granada W',)",False,False
+50147,Carolina Férez Méndez,Liga F,915.6166666666667,1027.75,FW,511.75,True,True,True,"('Real Betis Balompié',)","('Real Betis Balompié',)",False,False
+10386,Caroline Graham Hansen,Liga F,1001.5,724.8666666666667,FW,914.25,True,True,True,"('Barcelona WFC',)","('Barcelona WFC',)",False,False
+32225,Caroline Møller Hansen,Liga F,502.6333333333333,829.35,FW,283.43333333333334,True,True,True,"('Real Madrid CF W',)","('Real Madrid CF W',)",False,False
+32838,Claudia Pina Medina,Liga F,873.2,1041.15,FW,473.3833333333334,True,True,True,"('Barcelona WFC',)","('Barcelona WFC',)",False,False
+49998,Cristina Martín-Prieto Gutierrez,Liga F,1349.3833333333334,1275.8833333333332,FW,1300.55,True,True,True,"('Sevilla FC',)","('Sevilla FC',)",False,False
+409188,Edna Imade,Liga F,811.9666666666667,535.0833333333334,FW,749.6666666666666,True,True,True,"('Granada W',)","('Granada W',)",False,False
+62962,Esmee Brugts,Liga F,676.5833333333334,908.8666666666667,FW,482.41666666666663,True,True,True,"('Barcelona WFC',)","('Barcelona WFC',)",False,False
+408655,Esperanza Pizarro Pagalday,Liga F,1199.75,1087.2833333333333,FW,682.8,True,True,True,"('SD Eibar',)","('SD Eibar',)",False,False
+50152,Eva Maria Navarro,Liga F,762.9166666666666,1109.1166666666666,FW,501.15,True,True,True,"('Atletico Madrid W',)","('Atletico Madrid W',)",False,False
+53185,Fatoumata Kanteh Cham,Liga F,1262.25,980.3666666666667,FW,1228.95,True,True,True,"('Villarreal',)","('Villarreal',)",False,False
+135779,Gabriela Nunes da Silva,Liga F,1025.1666666666667,1005.5666666666666,FW,970.75,True,True,True,"('Levante UD Femenino',)","('Levante UD Femenino',)",False,False
+355040,Gift Nyakno Monday,Liga F,785.5,852.2333333333333,FW,329.53333333333336,True,True,True,"('Costa Adeje Tenerife',)","('Costa Adeje Tenerife',)",False,False
+6818,Hayley Emma Raso,Liga F,789.2833333333333,543.8,FW,556.6333333333333,True,True,True,"('Real Madrid CF W',)","('Real Madrid CF W',)",False,False
+327679,Irina Priscilla Uribe García,Liga F,1354.4333333333334,1124.3666666666666,FW,1242.4666666666667,True,True,True,"('FC Levante Badalona',)","('FC Levante Badalona',)",False,False
+409119,Isabel Corte Peláez,Liga F,864.1166666666667,1158.35,FW,393.03333333333336,True,True,True,"('CD Sporting de Huelva',)","('CD Sporting de Huelva',)",False,False
+325210,Ivonne Chacón,Liga F,861.4333333333333,698.8833333333333,FW,761.9333333333333,True,True,True,"('Valencia CF',)","('Valencia CF',)",False,False
+135953,Jassina Blom,Liga F,968.6833333333334,908.9333333333333,FW,901.3833333333333,True,True,True,"('Costa Adeje Tenerife',)","('Costa Adeje Tenerife',)",False,False
+49839,Jessica Dahiana Martínez Villagra,Liga F,1113.4666666666667,965.8,FW,701.4833333333333,True,True,True,"('FC Levante Badalona',)","('FC Levante Badalona',)",False,False
+50818,Julia Aguado,Liga F,757.6333333333333,518.85,FW,555.1666666666666,True,True,True,"('Real Betis Balompié',)","('Real Betis Balompié',)",False,False
+41010,Kayla McCoy,Liga F,1254.8333333333333,1352.7666666666667,FW,1021.8166666666666,True,True,True,"('Villarreal',)","('Villarreal',)",False,False
+386339,Linda Lizeth Caicedo Alegría,Liga F,969.85,1014.7166666666667,FW,426.33333333333337,True,True,True,"('Real Madrid CF W',)","('Real Madrid CF W',)",False,False
+392818,Luany Vitória da Silva Rosa,Liga F,971.3666666666667,853.65,FW,943.7166666666667,True,True,True,"('Madrid CFF',)","('Madrid CFF',)",False,False
+142138,Lucía Pardo Méndez,Liga F,738.1833333333333,705.5666666666667,FW,511.1,True,True,True,"('Madrid CFF',)","('Madrid CFF',)",False,False
+50014,Macarena Portales Nieto,Liga F,798.1666666666666,1172.8166666666666,FW,470.05,True,True,True,"('Valencia CF',)","('Valencia CF',)",False,False
+50042,Maria Inmaculada Gabarro Romero,Liga F,1163.4,1109.4333333333334,FW,969.0833333333334,True,True,True,"('Sevilla FC',)","('Sevilla FC',)",False,False
+321797,Marina Martí Serna,Liga F,646.3833333333333,588.75,FW,315.03333333333336,True,True,True,"('Valencia CF',)","('Valencia CF',)",False,False
+10161,María Francesca Caldentey Oliver,Liga F,940.8333333333334,641.5166666666667,FW,647.8166666666666,True,True,True,"('Barcelona WFC',)","('Barcelona WFC',)",False,False
+136429,Miku Kojima,Liga F,560.6833333333333,829.95,FW,344.71666666666664,True,True,True,"('CD Sporting de Huelva',)","('CD Sporting de Huelva',)",False,False
+69881,Mirari Uria Gabilondo,Liga F,534.5333333333333,511.3,FW,478.4666666666667,True,True,True,"('Real Sociedad de Fútbol',)","('Real Sociedad de Fútbol',)",False,False
+25510,Nahikari García Pérez,Liga F,892.15,1177.5,FW,874.3833333333333,True,True,True,"('Athletic Club Bilbao',)","('Athletic Club Bilbao',)",False,False
+136433,Naima García Aguilar,Liga F,1054.75,1006.7,FW,634.9666666666667,True,True,True,"('Granada W',)","('Granada W',)",False,False
+30961,Naomie Feller,Liga F,657.8,743.1,FW,582.5166666666667,True,True,True,"('Real Madrid CF W',)","('Real Madrid CF W',)",False,False
+50366,Nerea Eizaguirre Lasa,Liga F,1252.75,1139.4166666666667,FW,740.1999999999999,True,True,True,"('Real Sociedad de Fútbol',)","('Real Sociedad de Fútbol',)",False,False
+63425,Patrícia Hmírová,Liga F,739.3333333333334,872.4,FW,570.6833333333334,True,True,True,"('CD Sporting de Huelva',)","('CD Sporting de Huelva',)",False,False
+26156,Rasheedat Busayo Ajibade,Liga F,990.5333333333333,1181.1833333333334,FW,717.9333333333334,True,True,True,"('Atletico Madrid W',)","('Atletico Madrid W',)",False,False
+15613,Rinsola Omowunmiajike Babajide,Liga F,915.1833333333334,975.4333333333334,FW,610.3666666666667,True,True,True,"('Costa Adeje Tenerife',)","('Costa Adeje Tenerife',)",False,False
+222682,Salma Paralluelo Ayingono,Liga F,614.8833333333333,662.6666666666666,FW,513.25,True,True,True,"('Barcelona WFC',)","('Barcelona WFC',)",False,False
+32232,Sanni Maija Franssi,Liga F,1313.3333333333333,1177.75,FW,599.0,True,True,True,"('Real Sociedad de Fútbol',)","('Real Sociedad de Fútbol',)",False,False
+136994,Sheila Guijarro Gómez,Liga F,1335.2,760.1166666666667,FW,1335.2,True,True,True,"('Atletico Madrid W',)","('Atletico Madrid W',)",False,False
+24460,Signe Kallesøe Bruun,Liga F,615.2833333333333,778.7833333333333,FW,615.25,True,True,True,"('Real Madrid CF W',)","('Real Madrid CF W',)",False,False
+87186,Synne Jensen,Liga F,1154.7,752.2166666666667,FW,1154.7,True,True,True,"('Real Sociedad de Fútbol',)","('Real Sociedad de Fútbol',)",False,False
+25535,Tiffany Cameron,Liga F,786.1,825.4833333333333,FW,781.2833333333333,True,True,True,"('Real Betis Balompié',)","('Real Betis Balompié',)",False,False
+144143,Érika González Lombídez,Liga F,597.8166666666667,835.45,FW,379.3,True,True,True,"('Levante UD Femenino',)","('Levante UD Femenino',)",False,False
+42256,Ashley Nicole Sanchez,NWSL,956.75,699.1833333333334,AM,956.75,True,True,True,"('Washington Spirit',)","('Washington Spirit',)",False,False
+5016,Jessica Fishlock,NWSL,856.75,506.2833333333333,AM,446.5,True,True,True,"('Seattle Reign',)","('Seattle Reign',)",False,False
+25613,Narumi Miura,NWSL,959.05,1024.4166666666667,AM,537.7666666666667,True,True,True,"('North Carolina Courage',)","('North Carolina Courage',)",False,False
+389326,Penelope Hocking,NWSL,668.4333333333334,554.8,AM,499.90000000000003,True,True,True,"('Chicago Red Stars',)","('Chicago Red Stars',)",False,False
+5096,Savannah McCaskill,NWSL,1015.55,945.7833333333333,AM,795.0,True,True,True,"('Angel City',)","('Angel City',)",False,False
+389489,Adriana Leal da Silva,NWSL,1048.4166666666667,699.2333333333333,FW,828.3166666666666,True,True,True,"('Orlando Pride',)","('Orlando Pride',)",False,False
+5085,Alexandra Morgan Carrasco,NWSL,856.75,773.3,FW,844.5833333333334,True,True,True,"('San Diego Wave',)","('San Diego Wave',)",False,False
+389495,Alyssa Paola Thompson,NWSL,743.5333333333334,475.9833333333333,FW,625.8666666666667,True,True,True,"('Angel City',)","('Angel City',)",False,False
+4964,Ashley Hatch,NWSL,917.75,1005.4833333333333,FW,917.75,True,True,True,"('Washington Spirit',)","('Washington Spirit',)",False,False
+219565,Ava Cook,NWSL,462.76666666666665,580.3666666666667,FW,366.56666666666666,True,True,True,"('Chicago Red Stars',)","('Chicago Red Stars',)",False,False
+30556,Bethany Balcer,NWSL,814.7166666666667,637.2833333333333,FW,406.31666666666666,True,True,True,"('Seattle Reign',)","('Seattle Reign',)",False,False
+31934,Cecelia Kizer,NWSL,829.7166666666667,704.2166666666667,FW,562.7666666666667,True,True,True,"('KC Current',)","('KC Current',)",False,False
+219178,Diana Ordoñez,NWSL,804.25,601.4833333333333,FW,804.25,True,True,True,"('Houston Dash',)","('Houston Dash',)",False,False
+5044,Débora Cristiane de Oliveira,NWSL,858.4833333333333,767.9666666666667,FW,495.0,True,True,True,"('KC Current',)","('KC Current',)",False,False
+42262,Ella Stevens,NWSL,601.6833333333334,748.3,FW,459.33333333333337,True,True,True,"('Chicago Red Stars',)","('Chicago Red Stars',)",False,False
+25635,Hina Sugita,NWSL,694.3166666666666,677.1,FW,634.1,True,True,True,"('Portland Thorns',)","('Portland Thorns',)",False,False
+270219,Jaedyn Reese Shaw,NWSL,675.3666666666667,876.35,FW,344.35,True,True,True,"('San Diego Wave',)","('San Diego Wave',)",False,False
+26091,Jordyn Pamela Huitema,NWSL,873.1,624.9,FW,773.6166666666667,True,True,True,"('Seattle Reign',)","('Seattle Reign',)",False,False
+105708,Kerolin Nicoli Israel Ferraz,NWSL,988.5166666666667,730.2833333333333,FW,810.2,True,True,True,"('North Carolina Courage',)","('North Carolina Courage',)",False,False
+218503,Kirsten Davis,NWSL,639.85,606.15,FW,639.85,True,True,True,"('Racing Louisville FC',)","('Racing Louisville FC',)",False,False
+5055,Lynn Williams Biyendolo,NWSL,1067.9833333333333,727.3833333333333,FW,871.8,True,True,True,"('NJ/NY Gotham FC',)","('NJ/NY Gotham FC',)",False,False
+30520,Makenzy Doniak,NWSL,584.4833333333333,639.7333333333333,FW,221.4,True,True,True,"('San Diego Wave',)","('San Diego Wave',)",False,False
+33135,Maria Guadalupe Sanchez Morales,NWSL,850.8333333333334,974.5,FW,629.3833333333333,True,True,True,"('Houston Dash',)","('Houston Dash',)",False,False
+5082,Marta Vieira da Silva Veiga,NWSL,759.6166666666667,758.5,FW,522.4,True,True,True,"('Orlando Pride',)","('Orlando Pride',)",False,False
+8298,Megan Anna Rapinoe,NWSL,556.0166666666667,487.65000000000003,FW,556.0166666666667,True,True,True,"('Seattle Reign',)","('Seattle Reign',)",False,False
+389492,Messiah Bright,NWSL,779.45,665.8333333333334,FW,756.0666666666667,True,True,True,"('Orlando Pride',)","('Orlando Pride',)",False,False
+270224,Michelle Ivory Cooper,NWSL,789.7166666666667,953.2166666666667,FW,678.6833333333334,True,True,True,"('KC Current',)","('KC Current',)",False,False
+42247,Morgan Weaver,NWSL,890.95,968.4833333333333,FW,890.95,True,True,True,"('Portland Thorns',)","('Portland Thorns',)",False,False
+30558,Paige Monaghan,NWSL,552.4166666666666,648.7333333333333,FW,435.18333333333334,True,True,True,"('Racing Louisville FC',)","('Racing Louisville FC',)",False,False
+5086,Rachel Hill,NWSL,501.1166666666667,603.8666666666667,FW,373.2833333333333,True,True,True,"('San Diego Wave',)","('San Diego Wave',)",False,False
+24461,Shuang Wang,NWSL,785.0833333333333,540.1333333333333,FW,669.4166666666666,True,True,True,"('Racing Louisville FC',)","('Racing Louisville FC',)",False,False
+107917,Trinity Rain Moyer-Rodman,NWSL,1046.1166666666666,773.5166666666667,FW,1046.1166666666666,True,True,True,"('Washington Spirit',)","('Washington Spirit',)",False,False
+5093,Tyler Lussi,NWSL,581.55,591.0166666666667,FW,422.6666666666667,True,True,True,"('North Carolina Courage',)","('North Carolina Courage',)",False,False
+5039,Veronica Latsko,NWSL,504.1166666666667,629.7833333333333,FW,502.9666666666667,True,True,True,"('Seattle Reign',)","('Seattle Reign',)",False,False
+26051,Dalila Belén Ippolito,Serie A Women,761.7833333333333,828.1833333333333,AM,527.7,True,True,True,"('Pomigliano',)","('Pomigliano',)",False,False
+46984,Gina-Maria Chmielinski,Serie A Women,740.4833333333333,747.6833333333333,AM,429.0833333333333,True,True,True,"('Napoli W',)","('Napoli W',)",False,False
+15227,Verónica Boquete Giadáns,Serie A Women,791.5166666666667,720.7333333333333,AM,595.8833333333333,True,True,True,"('Fiorentina W',)","('Fiorentina W',)",False,False
+45883,Agnese Bonfantini,Serie A Women,544.0666666666666,499.85,FW,516.9,True,True,True,"('FC Internazionale Milano W',)","('FC Internazionale Milano W',)",False,False
+32161,Andrea Stašková,Serie A Women,740.5666666666667,593.85,FW,740.5,True,True,True,"('AC Milan W',)","('AC Milan W',)",False,False
+46230,Chanté-Mary Dompig,Serie A Women,675.4666666666667,501.3833333333333,FW,610.1333333333333,True,True,True,"('AC Milan W',)","('AC Milan W',)",False,False
+10206,Daniela Sabatino,Serie A Women,493.93333333333334,601.7,FW,493.93333333333334,True,True,True,"('Sassuolo W',)","('Sassuolo W',)",False,False
+30881,Emelyne Laurent,Serie A Women,474.4,582.7333333333333,FW,381.9,True,True,True,"('AC Milan W',)","('AC Milan W',)",False,False
+10392,Emilie Haavi,Serie A Women,705.6833333333333,721.2,FW,575.85,True,True,True,"('AS Roma W',)","('AS Roma W',)",False,False
+41950,Evelyne Viens,Serie A Women,498.9666666666667,659.2833333333333,FW,435.23333333333335,True,True,True,"('AS Roma W',)","('AS Roma W',)",False,False
+10656,Lineth Beerensteyn,Serie A Women,793.75,534.3166666666667,FW,730.6833333333333,True,True,True,"('Juventus W',)","('Juventus W',)",False,False
+46340,Margherita Monnecchi,Serie A Women,774.7833333333333,683.0,FW,431.06666666666666,True,True,True,"('Como W',)","('Como W',)",False,False
+45896,Michela Cambiaghi,Serie A Women,745.9666666666667,720.8333333333334,FW,745.9666666666667,True,True,True,"('FC Internazionale Milano W',)","('FC Internazionale Milano W',)",False,False
+49974,Michela Catena,Serie A Women,725.5333333333333,778.7333333333333,FW,441.35,True,True,True,"('Fiorentina W',)","('Fiorentina W',)",False,False
+362827,Oona Sevenius,Serie A Women,654.55,450.9,FW,654.55,True,True,True,"('Como W',)","('Como W',)",False,False
+32147,Paloma Lázaro Torres del Molino,Serie A Women,584.3333333333334,510.8,FW,546.25,True,True,True,"('Napoli W',)","('Napoli W',)",False,False
+317048,Tatiely Cristina Sena das Neves,Serie A Women,753.45,850.4,FW,616.55,True,True,True,"('Sampdoria W',)","('Sampdoria W',)",False,False
+25541,Valentina Giacinti,Serie A Women,567.4666666666667,579.1666666666666,FW,567.4666666666667,True,True,True,"('AS Roma W',)","('AS Roma W',)",False,False
+324931,Violah Nambi Ssebunya,Serie A Women,722.1666666666667,506.23333333333335,FW,706.4833333333333,True,True,True,"('Pomigliano',)","('Pomigliano',)",False,False
+4641,Francesca Kirby,WSL,509.06666666666666,489.84999999999997,AM,312.43333333333334,True,True,True,"('Chelsea FCW',)","('Chelsea FCW',)",False,False
+47008,Sjoeke Nüsken,WSL,641.2,567.3833333333333,AM,266.9,True,True,True,"('Chelsea FCW',)","('Chelsea FCW',)",False,False
+8297,Adriana Kristina Leon,WSL,562.25,658.7333333333333,FW,521.0833333333334,True,True,True,"('Aston Villa W',)","('Aston Villa W',)",False,False
+47521,Alessia Russo,WSL,969.9833333333333,857.1166666666667,FW,830.3333333333333,True,True,True,"('Arsenal WFC',)","('Arsenal WFC',)",False,False
+15788,Amalie Grønbak Thestrup,WSL,967.3333333333334,984.9666666666667,FW,967.3333333333334,True,True,True,"('Bristol City WFC',)","('Bristol City WFC',)",False,False
+15619,Bethany Mead,WSL,533.25,971.15,FW,493.26666666666665,True,True,True,"('Arsenal WFC',)","('Arsenal WFC',)",False,False
+11338,Caitlin Jade Foord,WSL,987.8666666666667,693.1,FW,929.4499999999999,True,True,True,"('Arsenal WFC',)","('Arsenal WFC',)",False,False
+84765,Carrie Jones,WSL,886.3833333333333,661.25,FW,468.6166666666667,True,True,True,"('Bristol City WFC',)","('Bristol City WFC',)",False,False
+87194,Celin Bizet Ildhusøy,WSL,897.8,586.9833333333333,FW,538.0,True,True,True,"('Tottenham Hotspur Women',)","('Tottenham Hotspur Women',)",False,False
+15570,Chloe Kelly,WSL,947.15,722.45,FW,813.7833333333333,True,True,True,"('Manchester City WFC',)","('Manchester City WFC',)",False,False
+276301,Elisabeth Terland,WSL,884.85,1011.3333333333334,FW,861.75,True,True,True,"('Brighton & Hove Albion WFC',)","('Brighton & Hove Albion WFC',)",False,False
+185543,Ffion Morgan,WSL,881.2666666666667,855.3000000000001,FW,615.6333333333333,True,True,True,"('Bristol City WFC',)","('Bristol City WFC',)",False,False
+25543,Geyse da Silva Ferreira,WSL,620.8666666666667,566.6,FW,591.3166666666667,True,True,True,"('Manchester United W',)","('Manchester United W',)",False,False
+46740,Grace Clinton,WSL,861.4833333333333,847.0,FW,370.05,True,True,True,"('Tottenham Hotspur Women',)","('Tottenham Hotspur Women',)",False,False
+61467,Jessica Naz,WSL,470.8333333333333,683.45,FW,393.05,True,True,True,"('Tottenham Hotspur Women',)","('Tottenham Hotspur Women',)",False,False
+62710,Johanna Rytting-Kaneryd,WSL,578.7166666666667,664.9,FW,275.8333333333333,True,True,True,"('Chelsea FCW',)","('Chelsea FCW',)",False,False
+21059,Katie Robinson,WSL,881.8333333333334,798.7666666666667,FW,415.6166666666667,True,True,True,"('Brighton & Hove Albion WFC',)","('Brighton & Hove Albion WFC',)",False,False
+46459,Katja Snoeijs,WSL,668.8833333333333,936.7166666666667,FW,509.4166666666667,True,True,True,"('Everton LFC',)","('Everton LFC',)",False,False
+25554,Khadija Monifa Shaw,WSL,765.55,701.3666666666667,FW,745.0333333333333,True,True,True,"('Manchester City WFC',)","('Manchester City WFC',)",False,False
+31532,Kirsty Hanson,WSL,602.9833333333333,646.35,FW,503.18333333333334,True,True,True,"('Aston Villa W',)","('Aston Villa W',)",False,False
+15555,Lauren Hemp,WSL,832.6,1052.3666666666666,FW,667.75,True,True,True,"('Manchester City WFC',)","('Manchester City WFC',)",False,False
+31539,Leah Galton,WSL,874.85,522.6666666666666,FW,732.15,True,True,True,"('Manchester United W',)","('Manchester United W',)",False,False
+10260,Lena Petermann,WSL,947.2333333333333,670.8666666666667,FW,947.2333333333333,True,True,True,"('Leicester City WFC',)","('Leicester City WFC',)",False,False
+25513,Lucía García Córdoba,WSL,553.3166666666666,802.8833333333333,FW,453.49999999999994,True,True,True,"('Manchester United W',)","('Manchester United W',)",False,False
+31558,Martha Thomas,WSL,979.6333333333333,456.9,FW,919.4,True,True,True,"('Tottenham Hotspur Women',)","('Tottenham Hotspur Women',)",False,False
+35693,Mary Boio Fowler,WSL,592.9,720.8166666666666,FW,387.8833333333333,True,True,True,"('Manchester City WFC',)","('Manchester City WFC',)",False,False
+4654,Nikita Parris,WSL,568.65,697.0833333333334,FW,539.1,True,True,True,"('Manchester United W',)","('Manchester United W',)",False,False
+5058,Rachel Daly,WSL,1074.6,864.6333333333333,FW,1074.6,True,True,True,"('Aston Villa W',)","('Aston Villa W',)",False,False
+401930,Riko Ueki,WSL,966.1166666666667,1017.2333333333333,FW,966.1166666666667,True,True,True,"('West Ham United LFC',)","('West Ham United LFC',)",False,False
+24706,Sophie Roman Haug,WSL,766.5166666666667,947.0166666666667,FW,766.5166666666667,True,True,True,"('Liverpool WFC',)","('Liverpool WFC',)",False,False
+25834,Viviane Asseyi,WSL,1000.3666666666667,1064.0666666666666,FW,823.7833333333333,True,True,True,"('West Ham United LFC',)","('West Ham United LFC',)",False,False
