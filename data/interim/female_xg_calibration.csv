@@ -1,0 +1,3 @@
+domain,subset,shots,goals,xG,goals_per_xG
+female (StatsBomb xG),"all shots, both halves",7122,995,892.6109734105,1.1147073357145618
+female (StatsBomb xG),"non-penalty shots, both halves",7030,922,820.5289734104999,1.1236653791367528

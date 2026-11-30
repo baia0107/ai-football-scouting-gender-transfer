@@ -1,0 +1,329 @@
+player_id,player,league_label,H1_minutes,H2_minutes,dominant_family_h1,dominant_family_h1_minutes
+37099,Thomas Müller,Bundesliga,616,1172,AM,495
+41330,Marco Reus,Bundesliga,997,746,AM,756
+80382,Mario Götze,Bundesliga,933,1294,AM,327
+83532,Harry Kane,Bundesliga,1510,1574,FW,1510
+84919,Michael Gregoritsch,Bundesliga,751,1128,FW,545
+92812,Kevin Volland,Bundesliga,642,868,AM,324
+104058,Niclas Füllkrug,Bundesliga,1382,1229,FW,1320
+108585,Alassane Pléa,Bundesliga,1315,737,FW,727
+109478,Philipp Hofmann,Bundesliga,879,841,FW,724
+115163,Jonas Hofmann,Bundesliga,1437,905,AM,1330
+115479,Wout Weghorst,Bundesliga,1162,1014,FW,1162
+115509,Marvin Ducksch,Bundesliga,1457,1432,FW,1306
+121192,Vincenzo Grifo,Bundesliga,1270,1246,AM,856
+126316,Takuma Asano,Bundesliga,1254,896,FW,917
+129368,Tim Kleindienst,Bundesliga,1613,1503,FW,1514
+130899,Yannick Gerhardt,Bundesliga,768,1030,AM,417
+132021,Ihlas Bebou,Bundesliga,831,995,FW,341
+141556,Julian Brandt,Bundesliga,1389,1044,AM,630
+142959,Lee Jae-Sung,Bundesliga,1210,1070,AM,961
+144711,Leroy Sané,Bundesliga,1490,821,AM,1490
+227655,Lucas Höler,Bundesliga,1285,1240,FW,902
+234364,Ludovic Ajorque,Bundesliga,974,583,FW,913
+236506,Serhou Guirassy,Bundesliga,1148,1285,FW,1081
+243889,Roland Sallai,Bundesliga,923,1081,AM,499
+260812,Jordan Siebatcheu,Bundesliga,599,994,FW,479
+261246,Kevin Behrens,Bundesliga,1206,880,FW,1125
+285654,Tim Skarke,Bundesliga,1249,1336,FW,767
+298145,Phillip Tietz,Bundesliga,1216,1323,FW,1112
+313405,Karim Onisiwo,Bundesliga,964,670,FW,550
+322087,Fredrik Jensen,Bundesliga,805,630,AM,568
+349888,Chris Führich,Bundesliga,1421,1360,AM,1206
+351339,Ermedin Demirovic,Bundesliga,1583,1551,AM,1407
+351354,Donyell Malen,Bundesliga,1147,811,FW,496
+353193,Niklas Beste,Bundesliga,1331,1413,AM,700
+353565,Jonas Wind,Bundesliga,1616,1293,FW,1616
+354555,Linton Maina,Bundesliga,1134,925,AM,732
+357091,Deniz Undav,Bundesliga,953,1374,FW,693
+361254,Mathias Honsak,Bundesliga,664,467,FW,272
+363618,Loïs Openda,Bundesliga,1445,1479,FW,1445
+369887,Lovro Majer,Bundesliga,1282,1018,AM,758
+369979,Christoph Baumgartner,Bundesliga,761,550,AM,399
+379252,Jamie Leweling,Bundesliga,664,1061,AM,286
+381550,Rubén Vargas,Bundesliga,870,1249,AM,684
+387125,Maximilian Beier,Bundesliga,1119,1497,FW,1022
+389376,Jan Thielmann,Bundesliga,570,1135,AM,360
+394749,Omar Marmoush,Bundesliga,1180,1342,FW,944
+394786,Florian Wirtz,Bundesliga,1369,1163,AM,1300
+395252,Jamal Musiala,Bundesliga,776,1106,AM,693
+395850,Tiago Tomás,Bundesliga,675,470,AM,292
+398374,Enzo Millot,Bundesliga,1205,1222,AM,715
+399772,Xavi Simons,Bundesliga,1447,1404,AM,1093
+400876,Luca Pfeiffer,Bundesliga,1181,600,FW,910
+408357,Eren Dinkçi,Bundesliga,1355,1447,AM,709
+408909,Marvin Pieringer,Bundesliga,854,798,FW,437
+419945,Merlin Röhl,Bundesliga,930,678,AM,343
+424191,Benjamin Sesko,Bundesliga,484,1211,FW,268
+436425,Jamie Gittens,Bundesliga,481,692,AM,206
+442306,Oscar Vilhelmsson,Bundesliga,538,967,FW,312
+444725,Farès Chaïbi,Bundesliga,1011,1078,AM,634
+471784,Brajan Gruda,Bundesliga,902,867,AM,721
+9270,Abdón Prats,La Liga,764,682,FW,596
+16942,Óscar Trejo,La Liga,761,768,AM,321
+29400,Robert Lewandowski,La Liga,1517,1502,FW,1441
+74603,Joselu,La Liga,1005,907,FW,690
+77636,Willian José,La Liga,1009,1152,FW,860
+79840,Kike García,La Liga,896,700,FW,628
+80241,Antoine Griezmann,La Liga,1696,1185,FW,1426
+82989,Isco,La Liga,1618,922,AM,1618
+91213,Álvaro Morata,La Liga,1373,708,FW,1229
+91242,Iago Aspas,La Liga,1511,1474,FW,1458
+97659,Gerard Moreno,La Liga,1327,1076,FW,1207
+98126,Ante Budimir,La Liga,1488,1129,FW,1393
+105591,Suso,La Liga,961,765,AM,545
+113708,Óliver Torres,La Liga,844,925,AM,304
+115587,Lucas Ocampos,La Liga,1605,1528,FW,848
+116227,Léo Baptistão,La Liga,1069,982,FW,699
+119189,Rubén García,La Liga,720,982,FW,544
+135242,Sandro Ramírez,La Liga,619,1328,FW,346
+135345,Álvaro García,La Liga,1487,1170,AM,765
+135366,Ayoze Pérez,La Liga,1561,927,AM,1266
+135572,Adri Embarba,La Liga,1335,1377,AM,936
+149121,Raúl de Tomás,La Liga,872,521,FW,755
+254352,Vedat Muriqi,La Liga,1177,1384,FW,1177
+255182,Iñaki Williams,La Liga,1691,1388,AM,1593
+261698,Gonzalo Melero,La Liga,835,450,AM,305
+273229,Cyle Larin,La Liga,962,1054,FW,602
+278721,Borja Mayoral,La Liga,1676,689,FW,1570
+296975,Artem Dovbyk,La Liga,1223,1611,FW,1091
+297546,Umar Sadiq,La Liga,720,520,FW,489
+298839,Mikel Oyarzabal,La Liga,1240,1112,FW,932
+299490,Dodi Lukébakio,La Liga,810,450,FW,345
+300447,Raphinha,La Liga,755,773,FW,507
+302497,Alexander Sørloth,La Liga,1269,1508,FW,1200
+303800,Lucas Boyé,La Liga,1321,1446,FW,1237
+322246,André Almeida,La Liga,523,533,AM,238
+323547,Youssef En-Nesyri,La Liga,1334,1503,FW,1160
+333048,Jørgen Strand Larsen,La Liga,1621,1460,FW,1548
+335041,Jon Guridi,La Liga,1483,1406,AM,711
+337782,Vinícius Júnior,La Liga,814,1210,FW,778
+344119,Maxi Gómez,La Liga,793,552,FW,513
+347862,Rodrygo,La Liga,1532,1052,FW,1450
+349760,Ferran Torres,La Liga,915,464,FW,552
+354526,Hugo Duro,La Liga,1682,1546,FW,1532
+362356,Chris Ramos,La Liga,1575,1300,FW,1349
+362431,João Félix,La Liga,1097,592,FW,933
+362602,Gorka Guruzeta,La Liga,1401,963,FW,1352
+364779,Myrto Uzuni,La Liga,1561,1127,FW,1097
+367857,Ander Barrenetxea,La Liga,892,658,FW,422
+370000,Álex Sola,La Liga,752,718,AM,520
+372469,Sergio Camello,La Liga,796,1013,FW,588
+377285,Takefusa Kubo,La Liga,1542,819,FW,882
+379868,Jude Bellingham,La Liga,1599,937,AM,1217
+381510,Oihan Sancet,La Liga,1330,773,AM,1281
+381713,Luis Rioja,La Liga,1613,1082,AM,1066
+388665,Largie Ramazani,La Liga,1183,563,AM,453
+395188,Rodri,La Liga,693,532,AM,464
+401174,Sergio Arribas,La Liga,1375,869,AM,834
+408449,Nico Williams,La Liga,1319,1098,AM,1319
+422873,Tasos Douvikas,La Liga,512,594,FW,256
+432209,Juanmi Latasa,La Liga,1162,601,FW,895
+463838,Fermín López,La Liga,589,1027,AM,195
+497564,Samu Aghehowa,La Liga,1119,1061,FW,916
+19453,Kevin Gameiro,Ligue 1,806,683,AM,417
+29595,Moussa Sissoko,Ligue 1,473,1526,AM,318
+44120,Pierre-Emerick Aubameyang,Ligue 1,1324,1539,FW,1242
+71381,Wahbi Khazri,Ligue 1,727,539,AM,519
+73078,Alexandre Lacazette,Ligue 1,1212,1266,FW,1161
+84477,Elbasan Rashani,Ligue 1,569,719,AM,352
+85693,Rémy Cabella,Ligue 1,1068,582,AM,834
+89946,Wissam Ben Yedder,Ligue 1,1126,1396,FW,1007
+114169,Florent Mollet,Ligue 1,1239,1010,AM,1005
+129819,Wesley Saïd,Ligue 1,543,604,FW,411
+135259,Steve Mounié,Ligue 1,869,1061,FW,633
+140051,Gaëtan Laborde,Ligue 1,1266,787,FW,1195
+234377,Téji Savanier,Ligue 1,1618,1388,AM,1226
+244560,Aleksandr Golovin,Ligue 1,1389,945,AM,1239
+262838,Takumi Minamino,Ligue 1,1194,1104,AM,996
+274934,Florian Sotoca,Ligue 1,1299,1535,AM,978
+276898,Grejohn Kyei,Ligue 1,666,492,FW,533
+280766,Jérémie Boga,Ligue 1,1084,1050,FW,1006
+296316,Angelo Fulgini,Ligue 1,889,626,AM,719
+299562,Ludovic Blas,Ligue 1,1047,670,FW,438
+300291,Romain Del Castillo,Ligue 1,1438,1198,FW,851
+300713,Kylian Mbappé,Ligue 1,1442,912,FW,1299
+303158,Yusuf Yazıcı,Ligue 1,886,543,AM,451
+329356,Martin Terrier,Ligue 1,500,1139,FW,203
+333542,Randal Kolo Muani,Ligue 1,550,845,FW,256
+339671,Aron Dønnum,Ligue 1,893,830,AM,405
+348654,Amine Gouiri,Ligue 1,1176,952,FW,668
+363181,Edon Zhegrova,Ligue 1,1242,1203,AM,1126
+366116,Iliman Ndiaye,Ligue 1,940,817,FW,497
+367780,Lee Kang-In,Ligue 1,837,731,FW,311
+370255,Junya Ito,Ligue 1,1648,1290,FW,1345
+379687,Thijs Dallinga,Ligue 1,1196,1545,FW,1064
+379700,Keito Nakamura,Ligue 1,730,770,FW,552
+382587,Evann Guessand,Ligue 1,669,1075,FW,388
+383798,Mohamed Daramy,Ligue 1,1080,691,FW,869
+383816,Mousa Al Tamari,Ligue 1,1383,703,AM,1064
+383855,Jonathan David,Ligue 1,1340,1502,FW,1299
+384005,Arnaud Kalimuendo,Ligue 1,965,1250,FW,830
+384065,Folarin Balogun,Ligue 1,979,876,FW,898
+386153,Rayan Cherki,Ligue 1,1149,738,AM,777
+395802,Gonçalo Ramos,Ligue 1,733,830,FW,580
+398398,Jérémy Le Douaron,Ligue 1,1241,526,FW,662
+399019,Cheikh Sabaly,Ligue 1,918,488,AM,632
+400163,Emmanuel Emegha,Ligue 1,1122,1141,FW,1021
+400304,Shamar Nicholson,Ligue 1,903,721,FW,807
+400505,Terem Moffi,Ligue 1,1179,918,FW,1102
+402130,Dilane Bakwa,Ligue 1,982,1376,AM,530
+403803,Martín Satriano,Ligue 1,836,1184,FW,653
+407661,Elye Wahi,Ligue 1,667,1171,FW,483
+408616,Akor Adams,Ligue 1,1492,939,FW,1492
+409837,Mostafa Mohamed,Ligue 1,1107,1038,FW,955
+414249,Matthis Abline,Ligue 1,465,678,FW,318
+422190,Mohamed Bayo,Ligue 1,951,552,FW,942
+425366,Bradley Barcola,Ligue 1,952,825,AM,594
+426340,Muhammed Cham,Ligue 1,1501,1273,AM,1054
+426648,Maghnes Akliouche,Ligue 1,588,1152,AM,384
+430297,Frank Magri,Ligue 1,1078,540,FW,730
+444086,Kévin Van Den Kerkhof,Ligue 1,883,1185,AM,540
+454324,Oumar Diakité,Ligue 1,685,1054,FW,478
+463147,Ernest Nuamah,Ligue 1,977,980,AM,404
+29463,Willian,Premier League,1113,1178,AM,570
+39308,Danny Welbeck,Premier League,578,1275,FW,279
+67491,Jordan Ayew,Premier League,1605,1203,AM,799
+69517,Michail Antonio,Premier League,873,983,FW,853
+71522,Andros Townsend,Premier League,600,763,AM,422
+73380,Chris Wood,Premier League,798,1300,FW,555
+91909,Son Heung-Min,Premier League,1789,1477,FW,1102
+94868,Pablo Sarabia,Premier League,675,1269,FW,326
+97692,Raheem Sterling,Premier League,1590,649,AM,1439
+108226,Mohamed Salah,Premier League,1839,1018,FW,1839
+116317,Abdoulaye Doucouré,Premier League,1607,1314,AM,1161
+119822,Neal Maupay,Premier League,909,770,FW,668
+123761,Bruno Fernandes,Premier League,1827,1686,AM,1725
+134332,Bobby De Cordova-Reid,Premier League,862,764,FW,416
+136459,Dominic Solanke,Premier League,1795,1936,FW,1795
+136741,Bernardo Silva,Premier League,1422,1456,AM,1108
+136824,Alex Iwobi,Premier League,1313,1267,AM,733
+137015,James Maddison,Premier League,966,1341,AM,966
+138695,Oliver McBurnie,Premier League,787,671,FW,698
+141469,Dominic Calvert-Lewin,Premier League,1088,1275,FW,992
+148503,Ollie Watkins,Premier League,1876,1774,FW,1876
+235755,Diogo Jota,Premier League,707,559,FW,588
+243254,Andreas Pereira,Premier League,1431,1406,AM,789
+262854,Hwang Hee-Chan,Premier League,1542,846,FW,1055
+263188,Carlton Morris,Premier League,1347,1840,FW,1237
+279379,Gabriel Jesus,Premier League,1014,640,FW,948
+296240,Yoane Wissa,Premier League,1611,1128,FW,1547
+299254,Alexander Isak,Premier League,1060,1448,FW,944
+300299,Marcus Rashford,Premier League,1357,1155,AM,985
+303924,Miguel Almirón,Premier League,1435,728,FW,1392
+315227,Erling Haaland,Premier League,1446,1381,FW,1446
+317804,Richarlison,Premier League,952,763,FW,534
+319756,Lucas Paquetá,Premier League,1649,1232,AM,1367
+322596,Jarrod Bowen,Premier League,1796,1583,AM,901
+328096,Jean-Philippe Mateta,Premier League,867,1700,FW,564
+331254,Phil Foden,Premier League,1581,1567,AM,1421
+331579,Justin Kluivert,Premier League,830,1271,AM,710
+332403,Eberechi Eze,Premier League,1024,1232,AM,659
+332867,Morgan Gibbs-White,Premier League,1815,1738,FW,911
+333044,Harry Wilson,Premier League,1172,690,FW,498
+344314,Marcus Tavernier,Premier League,1182,1169,AM,1046
+349669,Anthony Gordon,Premier League,1669,1562,FW,1577
+350088,Callum Hudson-Odoi,Premier League,527,1550,AM,217
+352825,Cody Gakpo,Premier League,891,990,FW,406
+352908,Chiedozie Ogbene,Premier League,1106,1150,AM,638
+353377,Bryan Mbeumo,Premier League,1442,772,FW,1442
+353397,Moussa Diaby,Premier League,1343,1098,FW,633
+355855,Dejan Kulusevski,Premier League,1892,1240,AM,1788
+357073,Antoine Semenyo,Premier League,903,1468,AM,806
+362145,Elijah Adebayo,Premier League,844,760,FW,601
+362758,Matheus Cunha,Premier League,1749,956,FW,1352
+364315,Antony,Premier League,942,570,AM,728
+365409,Julián Alvarez,Premier League,1646,1255,AM,1275
+367185,Bukayo Saka,Premier League,1745,1479,FW,1745
+368512,Keane Lewis-Potter,Premier League,569,1072,FW,403
+371281,Michael Olise,Premier League,671,757,FW,298
+371447,Lyle Foster,Premier League,869,1213,FW,726
+377168,Luis Díaz,Premier League,1223,1685,FW,1062
+379688,Brennan Johnson,Premier League,1103,1474,AM,762
+380546,Beto,Premier League,585,569,FW,393
+380706,Gabriel Martinelli,Premier League,1312,921,FW,1263
+382363,Cameron Archer,Premier League,1466,632,FW,1055
+388098,Jérémy Doku,Premier League,769,1021,AM,631
+395692,Cole Palmer,Premier League,1222,1723,AM,803
+400166,Mohammed Kudus,Premier League,1083,1718,AM,685
+400828,Darwin Núñez,Premier League,1184,1127,FW,980
+409376,Mykhailo Mudryk,Premier League,913,850,AM,613
+413211,Anthony Elanga,Premier League,1456,1303,FW,746
+423720,Evan Ferguson,Premier League,1071,480,FW,858
+424624,Zeki Amdouni,Premier League,1395,716,FW,1249
+426050,Nicolas Jackson,Premier League,1529,1603,FW,1333
+432384,Facundo Buonanotte,Premier League,503,1027,AM,302
+437022,Alejandro Garnacho,Premier League,1080,1741,AM,854
+439584,Rasmus Højlund,Premier League,1132,1234,FW,1016
+443004,Simon Adingra,Premier League,1287,1186,AM,1024
+24444,Olivier Giroud,Serie A,1274,1283,FW,1235
+33649,Milan Djuric,Serie A,1151,1533,FW,932
+34112,Antonio Candreva,Serie A,1546,1437,AM,1227
+40384,Giacomo Bonaventura,Serie A,1413,1042,AM,1376
+41073,Duván Zapata,Serie A,1502,1719,FW,1468
+67307,Nicolas Viola,Serie A,745,613,AM,542
+70087,Stephan El Shaarawy,Serie A,794,1111,FW,358
+70141,Ciro Immobile,Serie A,1071,720,FW,975
+78498,Romelu Lukaku,Serie A,1496,1377,FW,1469
+90000,Roberto Pereyra,Serie A,1107,911,FW,484
+93026,Felipe Anderson,Serie A,1396,1552,FW,1281
+99143,Florian Thauvin,Serie A,894,957,FW,728
+112272,Andrea Belotti,Serie A,731,1083,FW,550
+114863,Paulo Dybala,Serie A,1040,1053,FW,564
+122683,Matteo Politano,Serie A,1240,1266,FW,1048
+124209,Caleb Ekuban,Serie A,652,629,FW,388
+135057,Antonio Sanabria,Serie A,1138,1184,FW,839
+149029,Mattia Zaccagni,Serie A,1291,780,FW,1208
+149543,Federico Bonazzoli,Serie A,647,481,FW,336
+275831,Grigoris Kastanos,Serie A,1038,558,AM,555
+286828,Riccardo Orsolini,Serie A,949,1010,AM,755
+289252,Albert Gudmundsson,Serie A,1672,1608,FW,1470
+296322,Marcus Thuram,Serie A,1548,1303,FW,1548
+298510,Victor Osimhen,Serie A,1073,1073,FW,991
+299344,Lautaro Martínez,Serie A,1535,1305,FW,1498
+299451,Ademola Lookman,Serie A,1172,848,FW,829
+302650,Gianluca Scamacca,Serie A,698,864,FW,456
+302692,Christian Pulisic,Serie A,1312,1479,FW,817
+315287,Dany Mota,Serie A,1090,1126,FW,438
+315369,Dusan Vlahovic,Serie A,1137,1326,FW,978
+315755,Luka Jovic,Serie A,519,482,FW,312
+317544,Andrea Pinamonti,Serie A,1588,1674,FW,1588
+322094,Jonathan Ikoné,Serie A,862,960,AM,709
+322971,Federico Chiesa,Serie A,1201,1151,FW,1114
+343308,Teun Koopmeiners,Serie A,1613,1221,AM,1098
+343368,M'Bala Nzola,Serie A,1149,598,FW,821
+343975,Nikola Vlasic,Serie A,1424,1403,AM,980
+345322,Nico González,Serie A,1020,1095,AM,971
+345600,Pontus Almqvist,Serie A,1043,1231,FW,995
+349207,Rafael Leão,Serie A,1241,1480,FW,607
+349521,Mateo Retegui,Serie A,913,1469,FW,846
+349895,Abdou Harroui,Serie A,487,604,AM,258
+355391,Riccardo Sottil,Serie A,519,679,AM,337
+355994,Armand Laurienté,Serie A,1551,1556,AM,1311
+356733,Andrea Colpani,Serie A,1401,1416,AM,1082
+361406,Valentín Castellanos,Serie A,847,1009,FW,591
+363665,Samuel Chukwueze,Serie A,611,519,FW,246
+363936,Kaio Jorge,Serie A,461,456,FW,337
+365308,Alexis Saelemaekers,Serie A,925,1097,AM,727
+365410,Lucas Beltrán,Serie A,806,1030,FW,559
+367742,Cyril Ngonge,Serie A,1441,470,AM,1178
+370984,Khvicha Kvaratskhelia,Serie A,1467,1460,FW,1390
+371497,Giacomo Raspadori,Serie A,1109,673,FW,721
+372407,Kristian Thorstvedt,Serie A,1120,1428,AM,570
+373544,Nicolò Cambiaghi,Serie A,1319,1437,FW,1028
+379307,Reinier,Serie A,596,558,AM,462
+383956,Joshua Zirkzee,Serie A,1715,1238,FW,1673
+386390,Charles De Ketelaere,Serie A,997,1157,FW,767
+391047,Tomás Suslov,Serie A,974,1299,AM,637
+396971,Lewis Ferguson,Serie A,1767,1179,AM,1477
+398414,Dan Ndoye,Serie A,1100,810,AM,779
+404252,Nikola Krstovic,Serie A,1192,1330,FW,1095
+404497,Matteo Cancellieri,Serie A,1134,828,FW,509
+423448,Nedim Bajrami,Serie A,773,662,AM,403
+424819,Lorenzo Lucca,Serie A,1241,1569,FW,1018
+425056,Tommaso Baldanzi,Serie A,785,597,AM,593
+425079,Matías Soulé,Serie A,1619,1730,AM,839
+425118,Loum Tchaouna,Serie A,676,1625,AM,239
+432157,Zito Luvumbo,Serie A,1217,914,FW,547
+447146,Walid Cheddira,Serie A,953,1357,FW,752
+497758,Chukwubuikem Ikwuemesi,Serie A,662,524,FW,373

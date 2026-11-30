@@ -1,0 +1,3 @@
+domain,subset,shots,goals,xG,goals_per_xG
+male (openplay xG),"all shots, both halves",17845,2452,2233.0263671875,1.0980613735825688
+male (openplay xG),"non-penalty shots, both halves",17499,2180,1976.9715576171875,1.1026966936375753
