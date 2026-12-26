@@ -56,7 +56,6 @@ For the complete protocol and rationale, refer to the documentation below.
 .
 ├── README.md
 ├── requirements.txt
-├── requirements-lock.txt              # optional exact environment export, if available
 ├── docs/
 │   ├── decisions_log.md
 │   ├── literature_matrix.md
@@ -72,9 +71,11 @@ For the complete protocol and rationale, refer to the documentation below.
 │   ├── 04_ranking_evaluation.ipynb
 │   ├── 05_explainability.ipynb
 │   └── 06_domain_shift_diagnostic.ipynb
-├── data/                             # local / generated; not bundled with notebooks
-│   ├── interim/
-│   └── processed/
+├── data/
+│   ├── interim/                       # intermediate datasets and caches
+│   └── processed/                     # final modelling datasets
+│       ├── female_modelling_dataset_450min.parquet
+│       └── male_modelling_dataset_450min.parquet
 ├── results/                          # generated outputs
 │   ├── notebook_03/                   # includes NB03b results
 │   ├── notebook_04/
@@ -84,13 +85,16 @@ For the complete protocol and rationale, refer to the documentation below.
 └── report/                           # final report and LaTeX source, if included
 ```
 
-The tree describes the expected project layout. Local datasets, generated results, the environment lock and LaTeX source files may be distributed separately or recreated as described below.
+The tree describes the full project layout. The availability of intermediate data, generated results and LaTeX source files may vary; intermediate datasets and caches can be regenerated as described below.
 
 ## Reproducing the experiments
 
 ### 1. Set up the Python environment
 
-The original notebook metadata record **Python 3.12.11**. Work in an isolated Python 3.12 environment. Install the project dependencies from the repository root:
+The experiments were conducted using Python 3.12.11.
+An isolated Python 3.12 environment is recommended.
+
+Install the project dependencies from the repository root:
 
 ```bash
 python -m pip install -r requirements.txt
@@ -98,20 +102,22 @@ python -m pip check
 jupyter lab
 ```
 
-The requirements file lists direct dependencies. Exact library versions were not recorded in the supplied notebook metadata. If the original environment is available, capture its versions before changing them:
+The `requirements.txt` file lists the direct dependencies
+required to execute the notebooks.
 
-```bash
-python --version
-python -m pip freeze > requirements-lock.txt
-```
-
-If a verified, portable lock file from the original environment is included, use it for closer reproduction. Review Conda-specific/local-path entries before distributing a freeze export. Installing dependencies alone does not guarantee bit-for-bit reproducibility across environments or provider data versions.
+Exact dependency versions were not recorded. Consequently,
+minor numerical differences may arise across software
+versions, execution environments or provider data versions.
 
 ### 2. Obtain data and execute the notebooks
 
-Raw football event data are accessed through the `statsbombpy` and `openplay` packages; raw data and local data caches are not bundled with the notebook archive. Access and upstream availability are subject to the respective provider terms and interfaces. The notebooks generate intermediate and processed datasets in the expected directories.
+Raw football event data are accessed through the `statsbombpy` and `openplay` packages. Access, upstream availability and redistribution are subject to the respective provider terms and interfaces. The notebooks generate intermediate and processed datasets in the expected directories. Intermediate datasets and caches need not be distributed because they can be regenerated through the corresponding upstream notebooks.
 
-Run the notebooks in the following order, using **Restart Kernel and Run All** for each. Start Jupyter in the project root or the `notebooks/` directory.
+Start Jupyter in the project root or the `notebooks/` directory. The project supports two execution workflows, depending on the availability of intermediate and processed datasets.
+
+#### Full pipeline
+
+Run the notebooks in the following order, using **Restart Kernel and Run All** for each.
 
 | Order | Notebook | Purpose |
 |---:|---|---|
@@ -128,12 +134,18 @@ Run the notebooks in the following order, using **Restart Kernel and Run All** f
 
 NB06 can also run independently once the two final datasets exist.
 
-The final processed input files are:
+#### Modelling experiments only
+
+When the final processed datasets are available, the downstream experiments can be run without retrieving and preprocessing raw match events. The required input files are:
 
 - `data/processed/female_modelling_dataset_450min.parquet` — 177 rows.
 - `data/processed/male_modelling_dataset_450min.parquet` — 328 rows.
 
-If these exact final files are already available, NB03 onward can run from them, but this does not reproduce the upstream preprocessing. Avoid stale earlier datasets (especially the pre-correction female population of 178).
+From these exact final files, run the notebooks in order using **Restart Kernel and Run All** for each:
+
+`03 → 03b → 04 → 05 → 06`
+
+This workflow reproduces the downstream experimental analysis, not the upstream preprocessing. Avoid stale earlier datasets (especially the pre-correction female population of 178).
 
 ### 3. Results, consistency checks and caches
 
