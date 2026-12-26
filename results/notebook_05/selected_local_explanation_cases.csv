@@ -1,0 +1,10 @@
+model,player_id,player_name,mean_predicted_rank_0pct,mean_predicted_rank_100pct,mean_y_pred_0pct,mean_y_pred_100pct,rank_change_100_minus_0,case
+LightGBM,10154,Amanda Sampedro Bustos,143.5,53.3,0.2995215507352008,0.5116995518823995,90.2,largest_rise
+LightGBM,15788,Amalie Grønbak Thestrup,70.6,123.8,0.4561931578581107,0.3284915307014403,-53.2,largest_fall
+LightGBM,135263,Alicia-Sophie Gudorf,166.9,166.8,0.2334435337849074,0.24142181467857649,0.09999999999999432,most_stable
+LinearRegression,5096,Savannah McCaskill,138.0,76.8,0.31270892882199475,0.4343856022563678,61.2,largest_rise
+LinearRegression,408970,Vanessa Haim,54.5,117.6,0.49147031856263634,0.35001867037366574,-63.099999999999994,largest_fall
+LinearRegression,10386,Caroline Graham Hansen,1.0,1.0,1.208515814430125,1.2564705876962239,0.0,most_stable
+Ridge,5096,Savannah McCaskill,138.1,77.1,0.31377891379411643,0.43354908387408,61.0,largest_rise
+Ridge,408970,Vanessa Haim,55.2,117.7,0.4870089552223288,0.3505320769709796,-62.5,largest_fall
+Ridge,10386,Caroline Graham Hansen,1.0,1.0,1.2016404309877486,1.2560472154082205,0.0,most_stable

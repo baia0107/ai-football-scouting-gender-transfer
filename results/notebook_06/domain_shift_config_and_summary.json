@@ -1,0 +1,23 @@
+{
+  "male_n": 328,
+  "female_n": 177,
+  "features": [
+    "shots_per90",
+    "xG_per90",
+    "shots_on_target_per90",
+    "xA_per90",
+    "key_passes_per90",
+    "passes_into_final_third_per90",
+    "passes_into_penalty_area_per90",
+    "successful_dribbles_per90"
+  ],
+  "cv_splits": 5,
+  "cv_repeats": 20,
+  "observed_logistic_auc": 0.6066220446220446,
+  "permutation_p_value": 0.004975124378109453,
+  "n_permutations": 200,
+  "domain_label": {
+    "0": "male/openplay",
+    "1": "female/StatsBomb"
+  }
+}

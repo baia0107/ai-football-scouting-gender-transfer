@@ -1,0 +1,33 @@
+{
+  "source_notebook": "03_representation_experiments.ipynb",
+  "ranking_notebook": "04_ranking_evaluation.ipynb",
+  "female_n": 177,
+  "male_n": 328,
+  "n_splits": 5,
+  "n_repeats": 10,
+  "n_train_main": 140,
+  "representation_levels": [
+    0.0,
+    0.1,
+    0.25,
+    0.5,
+    0.75,
+    1.0
+  ],
+  "features": [
+    "shots_per90",
+    "xG_per90",
+    "shots_on_target_per90",
+    "xA_per90",
+    "key_passes_per90",
+    "passes_into_final_third_per90",
+    "passes_into_penalty_area_per90",
+    "successful_dribbles_per90"
+  ],
+  "target": "target_xG_xA_per90",
+  "methods": {
+    "LightGBM": "TreeSHAP",
+    "LinearRegression": "standardized coefficients",
+    "Ridge": "standardized coefficients"
+  }
+}

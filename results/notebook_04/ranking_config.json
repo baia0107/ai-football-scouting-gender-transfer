@@ -1,0 +1,24 @@
+{
+  "source_notebook": "03_representation_experiments.ipynb",
+  "source_predictions": "C:\\Users\\leono\\Downloads\\final\\results\\notebook_03\\representation_oof_predictions.csv",
+  "female_n": 177,
+  "n_repeats": 10,
+  "representation_levels": [
+    0.0,
+    0.1,
+    0.25,
+    0.5,
+    0.75,
+    1.0
+  ],
+  "ranking_primary_metrics": [
+    "NDCG_10pct",
+    "NDCG_20pct"
+  ],
+  "shortlist_cutoffs": [
+    0.1,
+    0.2
+  ],
+  "reference_condition_for_composition": 0.0,
+  "mean_baseline_excluded_from_ranking": true
+}

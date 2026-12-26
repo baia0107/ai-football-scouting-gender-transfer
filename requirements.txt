@@ -1,0 +1,74 @@
+# =============================================================================
+# Scouted by Men's Standards?
+# Female Representation and Gender Transfer in AI-Assisted Football Scouting
+# Author: Leonor Baia
+# Scope: Notebooks 00-06, including 03b (resampling noise-floor control)
+# =============================================================================
+#
+# Original execution environment: Python 3.12.11 (kernel: data).
+# Python version is recorded in the supplied notebook metadata.
+# Use an isolated environment with Python 3.12.
+#
+# Installation:
+#   python -m pip install -r requirements.txt
+#
+# This file declares the direct project dependencies and notebook tools.
+# Exact distribution versions were not recorded in the notebooks.
+# To capture the original environment, run these commands from its terminal:
+#   python --version
+#   python -m pip freeze > requirements-lock.txt
+#   python -m pip check
+# A lock exported from a Conda environment may contain local paths; review it
+# for portability before distributing it.
+#
+# -----------------------------------------------------------------------------
+# 1. Numerical computing, data processing and statistical analysis
+# -----------------------------------------------------------------------------
+numpy
+pandas
+scipy
+
+# -----------------------------------------------------------------------------
+# 2. Football event-data access (NB00, NB01_1, NB01_2, NB02_1, NB02_2)
+# -----------------------------------------------------------------------------
+statsbombpy
+openplay
+
+# -----------------------------------------------------------------------------
+# 3. Data storage and Parquet support
+# -----------------------------------------------------------------------------
+pyarrow
+
+# -----------------------------------------------------------------------------
+# 4. Machine learning and repeated cross-validation (NB03, NB03b, NB04, NB06)
+# -----------------------------------------------------------------------------
+scikit-learn
+lightgbm
+
+# -----------------------------------------------------------------------------
+# 5. Model explainability (NB05)
+# -----------------------------------------------------------------------------
+shap
+
+# -----------------------------------------------------------------------------
+# 6. Visualisation and report figure export
+# -----------------------------------------------------------------------------
+matplotlib
+
+# -----------------------------------------------------------------------------
+# 7. Interactive notebooks and document validation
+# -----------------------------------------------------------------------------
+ipython
+ipykernel
+jupyterlab
+nbformat
+
+# -----------------------------------------------------------------------------
+# Notes
+# -----------------------------------------------------------------------------
+# Standard-library modules (e.g. pathlib, json, hashlib, math, sys, warnings)
+# are shipped with Python and do not belong in this dependency list.
+# Transitive dependencies are resolved by the package installer.
+# Data access, provider availability, and platform-specific runtimes are
+# separate from Python package installation. See README for the data layout
+# and execution order. On some platforms LightGBM may need an OpenMP runtime.

@@ -1,0 +1,225 @@
+\documentclass[
+    reprint,
+    amsmath,
+    amssymb,
+    aps,
+    pra
+]{revtex4-1}
+
+\usepackage{graphicx}
+\usepackage{dcolumn}
+\usepackage{bm}
+\usepackage[hidelinks]{hyperref}
+
+\begin{document}
+
+\title{Scouted by Men's Standards? Female Representation and Gender Transfer in AI-Assisted Football Scouting}
+
+\author{Leonor Baía}
+
+\affiliation{
+Department of Computer Science\\
+Faculty of Sciences, University of Porto, Portugal\\
+Faculty of Engineering, University of Porto, Portugal
+}
+
+\date{January 5, 2027}
+
+\begin{abstract}
+AI-assisted football scouting is increasingly used to support player evaluation and recruitment, yet its evidence base remains strongly male-dominated. This study varies female representation from 0\% to 100\% in fixed-size training samples and evaluates predictive transfer and scouting rankings exclusively on female players. Greater female representation did not consistently improve predictive or ranking quality. Predicted shortlists overlapped only partly with the male-only shortlist, particularly for LightGBM. However, a resampling noise-floor control showed that most of this difference is compatible with the random choice of training players: LightGBM shortlists were unstable even at constant composition, and only a small excess change remained at the top 20\% for high female shares. Explainability analysis identified changes in feature reliance, and a domain classifier detected modest differences between the female and male feature spaces. Because gender and event-data provider are confounded, these findings concern cross-domain transfer rather than an isolated gender effect. Aggregate metrics can hide instability in individual scouting priorities, supporting explicit validation and stability checks on female players.
+
+\end{abstract}
+
+\maketitle
+
+\section{Introduction and Motivation}
+
+Artificial intelligence (AI) is increasingly being used to support football talent identification, performance assessment, and recruitment. Yet the evidence base behind these systems remains strongly male-dominated, raising questions about how reliably models developed from men's football transfer to women's football.
+
+The concern is not limited to predictive error. In scouting, model outputs are often used to rank players and reduce a large candidate pool to a manageable shortlist. Rankings therefore influence the allocation of human attention: players near the top are more likely to be reviewed by scouts, while those outside the top-$k$ may never reach the human evaluation stage. As a result, models with similar aggregate performance can still produce substantially different scouting decisions. Training-data representation may therefore affect not only how accurately players are evaluated, but also which players receive greater algorithmic visibility within the scouting process.
+
+This study investigates both predictive transfer and decision-level sensitivity by treating female representation in the training data as a controlled experimental variable. Rather than comparing only a male-trained and a female-trained model, the proportion of female players is progressively varied while keeping the training size fixed. All models are then evaluated on female players in terms of predictive performance, ranking quality, and top-$k$ shortlist composition. Explainability and domain-shift analyses are additionally used to characterise changes in fitted model behaviour across representation conditions.
+
+The main research question is:
+
+\textit{How does increasing female representation in male-dominated training data affect the transferability of AI-assisted football scouting models to female players?}
+
+This question is addressed through three sub-questions:
+
+\begin{itemize}
+    \item \textbf{RQ1 --- Predictive transfer:} How does increasing female representation affect the prediction of future attacking performance for female players?
+
+    \item \textbf{RQ2 --- Scouting consequences:} How does female representation affect the ranking and top-$k$ selection of female players?
+
+    \item \textbf{RQ3 --- Mitigation (secondary):} Can a gender-aware pooled model improve female-player transfer relative to a gender-blind pooled model?
+\end{itemize}
+
+Three hypotheses were specified beforehand. \textbf{H1:} increasing female representation lowers MAE on female players. \textbf{H2:} increasing female representation improves ranking quality (NDCG@$K$) and alters top-$k$ shortlist composition. \textbf{H3:} a gender-aware pooled model outperforms a gender-blind pooled model on female players.
+
+
+\section{Background and Related Work}
+
+Research on artificial intelligence for football talent identification remains strongly male-dominated. Zhou et al.~\cite{zhou2026} reviewed 20 studies applying AI to football talent identification and found that all relied on male-player populations, covering tasks such as developmental potential assessment, performance and role identification, and recruitment support. The authors also highlighted limitations in representativeness, external validation, and generalizability, explicitly warning against directly transferring frameworks developed on male samples to women's football. This broader representation gap is also visible beyond AI: Clausen et al.~\cite{clausen2026} analysed 722 studies on elite football performance and injury research and found that female players accounted for only about 7\% of participants. Similar concerns were reported in a systematic review of machine learning for talent identification in team sports, where study populations were predominantly male and external validation remained limited~\cite{mltalent2026}.
+
+Recent work has begun to address women's football more directly. Song and Kim~\cite{songkim2026} proposed a ranking-based approach to talent identification for goal-scoring analysis in women's football, providing a close methodological precedent for treating scouting as a ranking problem rather than only a prediction task. In parallel, StatsBomb/Hudl compared gender-unaware, gender-aware, and gender-specific modelling strategies for expected-goals and expected-pass models in football analytics~\cite{statsbombwomen}. Their analysis reported the strongest performance for a pooled model that explicitly included gender information. Although this industry analysis is not peer-reviewed, it motivates the comparison between gender-blind and gender-aware pooled modelling considered in this study. Work on talent identification in elite women's soccer further reinforces that female-specific scouting and development remain comparatively underexplored~\cite{mcewan2026}.
+
+The study is also grounded in Responsible AI research. Suresh and Guttag~\cite{sureshguttag} describe how harms can emerge throughout the machine-learning lifecycle when the population represented in training data differs from the population encountered at deployment. This is directly relevant to male-to-female model transfer. Moreover, ranking introduces an additional decision layer: Rastogi and Joachims~\cite{rastogijoachims} show that ranking systems are commonly used to concentrate limited human attention on a manageable subset of candidates, and that unequal uncertainty across groups can affect who receives that attention.
+
+Together, these studies motivate three methodological choices adopted in this work: evaluating transfer specifically on female players, analysing scouting as a ranking problem in addition to a prediction problem, and comparing gender-blind with gender-aware modelling strategies. They also support evaluating model behaviour at multiple levels, since aggregate predictive performance alone may not capture changes in who is prioritised by the system.
+
+\section{Methodology and Experimental Setup}
+
+\subsection{Data and Temporal Design}
+
+The study combines domestic league event data from the 2023/24 season and the 2023 NWSL season. Women's data were obtained from StatsBomb and cover the Women's Super League, Liga F, Frauen-Bundesliga, Serie A Women, and the NWSL. Men's data were obtained from openplay and cover the Premier League, La Liga, Serie A, Bundesliga, and Ligue 1. The NWSL uses its 2023 season because the competition follows a calendar-year format.
+
+\begin{table}[b]
+\centering
+\caption{Final modelling populations.}
+\label{tab:data}
+\begin{tabular}{l l l c}
+\hline
+Domain & Provider & Competitions & $N$ \\
+\hline
+Female & StatsBomb & 5 leagues & 177 \\
+Male & openplay & 5 leagues & 328 \\
+\hline
+\end{tabular}
+\end{table}
+
+The analysis was restricted to forwards (FW) and attacking midfielders (AM), as these roles are most directly associated with the attacking outcomes captured by the target ($xG+xA$ per 90). This reduces positional heterogeneity and limits comparisons between players whose responsibilities are poorly represented by the chosen performance measure.
+
+Each regular season was divided into two observation windows: H1 provided the predictors and H2 the observed attacking outcome. Post-season fixtures were excluded.
+
+For the women's data, the split was initially defined by matchweek. A leakage audit identified two postponed Liga F matches that belonged structurally to H1 but were played after H2 had already started. These matches were excluded from the H1 predictor window, reducing the final female population from 178 to 177 players. The men's split was defined directly by calendar date, with an explicit check confirming that all H1 matches occurred before H2.
+
+After the temporal correction, the 300-, 450-, and 600-minute thresholds retained 230, 177, and 120 eligible female players, respectively (328 male players at 450 minutes). A minimum of 450 minutes in both halves was selected as a pragmatic compromise between sample retention and exposure stability. Eligibility and dominant H1 position were determined per player and league.
+
+Because the two domains come from different event-data providers, gender and provider are perfectly confounded. The analysis should therefore be interpreted as transfer between male/openplay and female/StatsBomb modelling domains rather than as a purely causal estimate of gender effects.
+
+\subsection{Features and Prediction Target}
+
+Carry-based variables were removed because openplay does not provide an event directly equivalent to the StatsBomb \textit{Carry} event. The variable \texttt{actions\_in\_box\_per90} was initially retained because comparable pitch regions could be reconstructed in both datasets. However, its cross-domain distribution showed a substantial scale mismatch (female mean $\approx 15.18$; male mean $\approx 5.13$), markedly larger than for the remaining candidate variables. As the discrepancy could reflect event-recording practices, genuine football differences, or both, the feature was conservatively excluded from both datasets. The remaining eight variables had closer marginal distributions, without establishing measurement equivalence.
+
+The final feature space comprised eight attacking variables, all computed from H1 and normalised per 90 minutes: shots, expected goals ($xG$), shots on target, expected assists ($xA$), key passes, passes into the final third, passes into the penalty area, and successful dribbles. Each provider's own xG model was used (StatsBomb and openplay's \texttt{openplay\_xg\_v1}); xA was derived from the xG of shots linked to assisting passes.
+
+Future attacking performance was measured from H2 using:
+
+\begin{equation}
+\text{Future Attacking Output}
+=
+\frac{H2\ xG + H2\ xA}{H2\ minutes}\times90.
+\end{equation}
+
+This target is interpreted as an operational proxy for future attacking production rather than as a complete measure of football talent.
+
+\subsection{Representation Experiment}
+
+The main experiment varies training-data composition while keeping the total training size fixed at 140 players. Six female-representation conditions were evaluated:
+
+\begin{equation}
+0\%,\ 10\%,\ 25\%,\ 50\%,\ 75\%,\ 100\%.
+\end{equation}
+
+For example, the 0\% condition contains 140 male players, while the 50\% condition contains 70 male and 70 female players. Evaluation was always performed on female players.
+
+A repeated out-of-fold procedure used 5 folds and 10 repetitions, with female test folds stratified by league and balanced by FW/AM where possible. Training samples were drawn without replacement, approximately preserving league and position composition within each domain. Sampling and seeds were paired across representation levels. Each repeat yielded one held-out prediction per female player and condition. This is retrospective cross-player validation with temporally ordered predictors and outcomes, not a prospective evaluation on a later season.
+
+\subsection{Models and Evaluation}
+
+Three regression models were compared. LightGBM was used to capture nonlinear relationships and feature interactions, while Ridge Regression provided a regularised linear baseline. Ordinary Least Squares (OLS) Linear Regression was added after the initial Ridge results as a diagnostic comparator to assess whether Ridge's performance reflected the benefit of regularisation or a more general linear structure in the data. Both linear models used training-fold-only standardisation. Model specifications were fixed across representation conditions. The baselines were the training-target mean and persistence (each held-out player's H1 attacking output).
+
+For RQ1, predictive transfer was assessed using Mean Absolute Error (MAE) and Spearman rank correlation. RQ2 used NDCG at the top 10\% and 20\% (18 and 36 players), plus precision and recall using the actual H2 top 20\% as the relevant set. NDCG retains continuous H2 relevance; shortlist changes were measured using Jaccard similarity (intersection divided by union) against the same model's 0\% female list. To separate representation effects from resampling noise, the whole experiment was repeated once (replicate B) with identical folds but independent training draws and model seeds. The overlap between the 0\% shortlists of replicates A and B is the noise floor; the excess change at female share $c$ is this noise floor minus the overlap between the 0\% shortlist of A and the $c$\% shortlist of B, with a bootstrap interval over repeats. Metrics were computed on the complete female out-of-fold predictions for each repeat. The 95\% bootstrap intervals describe variability across repeats on the same players, not independent population-level uncertainty.
+
+RQ3 compared four LightGBM strategies: male-only, female-only, pooled gender-blind, and pooled gender-aware. Unlike RQ1, all available training observations were used in each strategy. The two pooled models shared observations but had strategy-specific random seeds; the aware model additionally received a binary domain indicator. This is not a strict single-variable ablation.
+
+Model behaviour was examined using out-of-fold TreeSHAP for LightGBM and standardised coefficients for OLS and Ridge. Domain separability was assessed with Logistic Regression and LightGBM classification (5 folds, 20 repeats); a 200-permutation test used the same CV procedure for the observed and null logistic-model AUC.
+
+\section{Results and Discussion}
+
+\subsection{RQ1: Predictive Transfer}
+
+Increasing female representation did not consistently improve predictive performance on female players. As shown in Fig.~\ref{fig:predictive}, LightGBM obtained an MAE of approximately 0.149 in the 0\% female condition and 0.154 in the 100\% condition, with no monotonic improvement as female representation increased. Its Spearman correlation similarly decreased from approximately 0.553 to 0.491.
+
+The linear models were more accurate and stable: Ridge MAE ranged from 0.1383 to 0.1397, and OLS from 0.1387 to 0.1400. Their similarity suggests that regularisation adds little relative to the linear specification tested. Persistence achieved MAE 0.1453 and Spearman 0.6021, outperforming LightGBM on both metrics at every representation level. The linear models improved MAE but not consistently Spearman relative to persistence.
+
+These results do not support H1 as a general effect: progressively adding female data did not systematically improve transfer to female players. In particular, female-only training was not superior to male-dominated or mixed training. The results suggest transferable predictive signal in the retained features, but greater representation alone does not guarantee better generalisation in this setting. Removing the highest female H2 target preserved the main LightGBM trend, although linear models showed small improvements at higher female shares in that sensitivity run.
+
+\begin{figure*}[t]
+    \centering
+    \includegraphics[width=0.95\textwidth]{rq1_predictive_performance.pdf}
+    \caption{Predictive performance across female-representation conditions. Error bars represent 95\% repeated-CV bootstrap intervals. Lower MAE indicates better predictive accuracy, while higher Spearman correlation indicates stronger ranking consistency. The dashed line represents the persistence baseline.}
+    \label{fig:predictive}
+\end{figure*}
+
+\subsection{RQ2: Ranking and Shortlist Consequences}
+
+The ranking results reveal a different pattern. Overall ranking quality remained relatively stable as female representation increased, with no consistent monotonic improvement. For example, LightGBM NDCG@10\% ranged from 0.67 to 0.68, compared with 0.78--0.80 for OLS and Ridge. Similar behaviour was observed at NDCG@20\%. Persistence achieved 0.796 and 0.821, respectively, exceeding LightGBM throughout and remaining competitive with the linear models. The precision of the predicted top 10\% against the actual top 20\% was about 0.60--0.66 at the 0\% and 100\% conditions for all three models (recall about 0.30--0.33, with a maximum attainable value of 0.5). Thus, higher female representation did not systematically improve ranking quality.
+
+Relative to the 0\% shortlist, the top 10\% Jaccard similarity of LightGBM decreased from 1.00 to approximately 0.54, 0.45, 0.36, 0.35, and 0.31 for the 10--100\% conditions, while OLS and Ridge reached about 0.61--0.62 at 100\%. This comparison, however, shares the sampling seed and ignores resampling noise. In replicate B, two independent 0\% draws overlapped only 0.36 for LightGBM and 0.62 for OLS/Ridge (top 10\%), which equals the overlap observed at 50--100\% female share for LightGBM and at 100\% for the linear models. Accordingly, no excess change beyond the noise floor could be distinguished from zero at the top 10\% (all bootstrap intervals included 0). At the top 20\%, the noise floor was 0.51 for LightGBM and 0.71--0.72 for the linear models, and a small excess change appeared at high female shares: 0.06 for LightGBM at 75\% and 100\% (intervals [0.02, 0.10] and [0.03, 0.09]) and about 0.10 for OLS and Ridge at 100\% (intervals [0.04, 0.17] and [0.03, 0.17]).
+
+Two conclusions follow. First, shortlist instability is largely a property of the model rather than of representation: LightGBM shortlists change simply because a different random subset of 140 players is drawn (predictions from independent 0\% draws correlated 0.83 for LightGBM against 0.95 for OLS and Ridge). Second, only a modest part of the change is attributable to female representation, and only at the top 20\% with high female shares. H2 is therefore weakly supported: ranking quality does not improve and composition changes beyond noise are small. The practical message nevertheless holds for scouting: a LightGBM shortlist trained on 140 players is unstable even at unchanged composition, so shortlist stability should be audited alongside aggregate metrics. At 100\% female, the draw covers almost the whole female training pool (140 of about 141 players), so same-level noise cannot be estimated there and the 0\% draw is the reference.
+
+\begin{figure*}[t]
+    \centering
+    \includegraphics[width=0.95\textwidth]{rq2_ranking_and_shortlist.pdf}
+    \caption{Ranking quality and top 10\% shortlist overlap across female-representation conditions. Error bars represent 95\% repeated-CV bootstrap intervals. NDCG@10\% remains relatively stable, while Jaccard similarity relative to the 0\% female condition decreases as training composition changes, particularly for LightGBM; a large part of this decrease is within resampling noise (see text).}
+    \label{fig:ranking_shortlist}
+\end{figure*}
+
+
+\subsection{RQ3: Gender-Aware Mitigation}
+
+The gender-aware pooled model did not improve female-player transfer over the gender-blind alternative. The results are summarised in Table~\ref{tab:rq3}.
+
+\begin{table}[h]
+\centering
+\caption{RQ3 performance on female players.}
+\label{tab:rq3}
+\begin{tabular}{lcc}
+\hline
+Training strategy & MAE & Spearman \\
+\hline
+Male-only     & 0.1433 & 0.5722 \\
+Female-only   & 0.1552 & 0.4987 \\
+Pooled blind  & 0.1442 & 0.5743 \\
+Pooled aware  & 0.1453 & 0.5708 \\
+\hline
+\end{tabular}
+\end{table}
+
+The pooled-aware model was slightly worse on both metrics ($\Delta$MAE = +0.0011; $\Delta$Spearman = -0.0035). H3 was not supported by this comparison. The indicator also identifies provider exactly, and the differing seeds limit attribution of the small differences to the indicator alone.
+
+\subsection{Explaining Decision Changes}
+
+Across all models and representation conditions, $xG$ per 90 ranked first in global feature importance. However, the feature-importance rank correlations between 0\% and 100\% training were only 0.238 for LightGBM and 0.167 for both linear models. Thus, the more stable linear shortlists did not correspond to more stable feature-priority orderings. Small differences between neighbouring importance values may partly explain these rank shifts.
+
+For LightGBM, shots on target fell from second to sixth in feature importance, while key passes rose from sixth to third and final-third passes from eighth to fourth. An illustrative extreme case is Amanda Sampedro Bustos, whose mean rank improved from 143.5 to 53.3. Her mean SHAP contribution from key passes increased from 0.024 to 0.127, and from final-third passes from 0.009 to 0.085. The female-trained model assigned relatively greater positive weight to her creative and progression-related profile, although her mean rank remained outside the top 18. In the linear models, Savannah McCaskill rose by about 61 positions and Vanessa Haim fell by about 63, while the top-ranked player (Caroline Graham Hansen) stayed first under both conditions. This is an example of changing fitted-model priorities rather than evidence of shortlist entry or greater player quality; since rankings also move across independent draws, part of such a shift may not be due to representation.
+
+The larger LightGBM shortlist changes are better explained by its sensitivity to the random training draw (previous subsection) than by changes in feature reliance, and no analysis here tests a causal mechanism from feature reliance to shortlists.
+
+\subsection{Domain Shift Diagnostic}
+
+Logistic Regression and LightGBM achieved mean ROC-AUC scores of 0.6066 and 0.6330, respectively. Using identical CV procedures for the observed and permuted labels, none of 200 permuted logistic-model AUCs reached the observed statistic ($p=1/201\approx0.004975$ with the plus-one correction). This supports modest but detectable domain separability under the row-level exchangeability assumption.
+
+Penalty-area passes and key passes contributed most to the classifier's performance: removing them reduced logistic AUC by approximately 0.060 and 0.036, respectively. The modest separability is consistent with the predictive transfer results, but does not establish equality of conditional predictive relationships or explain shortlist changes causally.
+
+\subsection{Overall Discussion and Limitations}
+
+The principal Responsible AI concern is the difference between aggregate predictive quality and the allocation of algorithmic visibility. A similar NDCG does not guarantee that the same players receive attention. These are simulated scouting priorities, however, not observed recruitment decisions or evidence that one shortlist is fairer.
+
+The main limitation is perfect confounding between gender and provider: comparable male and female domestic-league coverage from the same provider and season was not available for the selected design. Compatibility and aggregate xG-calibration audits mitigate, but cannot eliminate, measurement differences. Additional limitations include the NWSL calendar-year mismatch, differences in provider position taxonomies (AM accounts for 10.7\% of female and 39.3\% of male players), and the playing-time clock discrepancy (estimated per-90 inflation upper bound averaging about 3\% in the female data). Neither the NWSL exclusion nor alternative harmonisation was tested.
+
+The H2 minimum-minute requirement also conditions eligibility on future availability, restricting generalisation to players who remain active. The female sample is small, repeated CV reuses the same players, and the outcome measures attacking production rather than multidimensional talent. The domain permutation test does not account for possible team or league clustering. These limitations preclude causal gender or fairness conclusions and motivate female-specific validation.
+
+\section{Conclusions and Future Work}
+
+Increasing female representation in fixed-size training samples did not consistently improve predictive transfer or ranking quality in this study. OLS and Ridge achieved lower MAE than LightGBM and persistence, but provided no consistent ranking improvement over persistence. The gender-aware pooled LightGBM model did not outperform its gender-blind counterpart.
+
+At the decision level, shortlists differed from the male-only shortlist, but a resampling noise-floor control showed that most of this difference is compatible with the random choice of training players, especially for LightGBM, whose shortlists were unstable even at constant composition; female representation produced only a small excess change, at the top 20\% and high female shares. The results therefore support explicit evaluation on female players that includes the stability of individual scouting priorities, rather than assuming that similar aggregate scores imply equivalent decisions. They do not establish that female-only training is intrinsically superior or fairer.
+
+Future work should use aligned male and female data from the same provider, harmonise position and playing-time definitions, and evaluate larger multi-season populations prospectively. More independent replicates would tighten the noise-floor estimate, which relied on a single additional replicate. Extending the target and feature space to broader scouting criteria and assessing uncertainty near shortlist boundaries would further strengthen the practical relevance of these analyses.
+
+\bibliographystyle{apsrev4-1}
+\bibliography{references}
+\end{document}

@@ -1,246 +1,57 @@
-# Scouted by Men’s Standards?
+# Scouted by Men's Standards? Female Representation and Gender Transfer in AI-Assisted Football Scouting
 
-### Female Representation and Gender Transfer in AI-Assisted Football Scouting
+Leonor Baía — AI & Society (MIA, FCUP/FEUP), individual assignment, 2026/27.
 
-This repository contains the experimental work developed for the **Artificial Intelligence and Society** course.
+**Research question.** How does increasing female representation in male-dominated training data affect the transferability of AI-assisted football scouting models to female players?
 
-## Project Overview
+| | Question | Hypothesis |
+|---|---|---|
+| RQ1 | Predictive transfer to female players | H1: female share ↑ ⇒ MAE ↓ |
+| RQ2 | Ranking quality and top-k shortlist composition | H2: female share ↑ ⇒ NDCG@K ↑ and shortlist composition changes |
+| RQ3 | Gender-aware vs gender-blind pooled model | H3: aware outperforms blind |
 
-AI-assisted scouting can influence which football players receive human attention, yet talent-identification research has historically relied predominantly on male-player data.
+## Design in one paragraph
 
-This project investigates how increasing female representation in male-dominated training data affects the transferability of AI-assisted football scouting models to female players.
+Predictors are 8 per-90 features from the first half of a season (H1); the target is future attacking output in H2, `(xG+xA)/minutes×90` (a proxy for attacking production, not talent). Population: FW/AM players with ≥450 minutes in both halves — **177 women** (StatsBomb Open Data: WSL, Liga F, Frauen-Bundesliga, Serie A Women, NWSL 2023) and **328 men** (openplay, 2023/24: Premier League, La Liga, Serie A, Bundesliga, Ligue 1). Two postponed Liga F fixtures played after H2 started were removed from the H1 window (178 → 177). Training size is fixed at 140 players; female share is 0/10/25/50/75/100%; evaluation is always on female players (5 folds × 10 repeats, stratified by league). Models: LightGBM, Ridge, OLS (added after the first results); baselines: training mean and H1 persistence.
 
-Using public male and female football event data, models will use past player performance to predict **future attacking performance** and generate limited scouting shortlists.
+## Repository structure
 
-The study focuses not only on predictive performance, but also on whether different levels of female representation change **which female players are prioritised by the model**.
-
----
-
-## Main Research Question
-
-> **How does increasing female representation in male-dominated training data affect the transferability of AI-assisted football scouting models to female players?**
-
-### Research Questions
-
-**RQ1 — Predictive Transfer**  
-How does increasing female representation in the training data affect the prediction of future attacking performance for female players?
-
-**RQ2 — Scouting Consequences**  
-How does female representation affect the ranking and top-k selection of female players for scouting?
-
-**RQ3 — Mitigation**  
-Can a gender-aware pooled model reduce male-to-female transfer gaps compared with a gender-blind pooled model?
-
----
-
-## Hypotheses
-
-**H1**  
-Increasing female representation in the training data will improve predictive performance on female players.
-
-**H2**  
-Increasing female representation will improve female-player ranking quality and may change the composition of top-k scouting shortlists.
-
-**H3**  
-A gender-aware pooled model will outperform a gender-blind pooled model when evaluated on female players.
-
----
-
-## Data
-
-The project uses public football event data from **StatsBomb Open Data**.
-
-The initial female dataset includes:
-
-- FA Women's Super League 2023/24
-- Liga F 2023/24
-- Frauen-Bundesliga 2023/24
-- Serie A Women 2023/24
-- NWSL 2023
-
-Male competitions will be selected according to data availability and temporal comparability.
-
-Raw StatsBomb data are not stored directly in this repository.
-
----
-
-## Temporal Design
-
-Each season is divided chronologically into two periods:
-
-```text
-First half of the season
-        ↓
-Player features
-        ↓
-Machine-learning model
-        ↓
-Prediction
-        ↓
-Second-half attacking performance
+```
+notebooks/
+  00_openplay_compatibility_audit.ipynb   feasibility of the male provider
+  01_1_data_audit_female.ipynb            female population, H1/H2 split, temporal-leakage audit
+  01_2_data_audit_male.ipynb              male population
+  02_1_feature_engineering_female.ipynb   female features + target
+  02_2_feature_engineering_male.ipynb     male features + target; freezes the 8-feature schema
+  03_representation_experiments.ipynb     RQ1 and RQ3
+  03b_noise_floor.ipynb                   resampling noise floor for shortlist overlap (supports RQ2)
+  04_ranking_evaluation.ipynb             RQ2: NDCG, precision/recall, shortlist composition
+  05_explainability.ipynb                 SHAP / coefficients, rank movements
+  06_domain_shift_diagnostic.ipynb        male/openplay vs female/StatsBomb classifier
+report/main.tex                           LaTeX source (revtex4-1); needs references.bib
+results/                                  CSV outputs per notebook and figures (generated)
+data/                                     NOT included (see below)
+requirements.txt
 ```
 
-The first half is therefore treated as past information, while the second half represents future observed performance.
+## How to reproduce
 
-This design helps prevent temporal leakage.
+1. `pip install -r requirements.txt` (versions were not captured; run `python -m pip freeze > requirements-lock.txt` in your environment to record them).
+2. Run the notebooks **in this order**, each with *Restart Kernel and Run All*, from the project root or `notebooks/`:
+   `00 → 01_1 → 01_2 → 02_1 → 02_2 → 03 → 03b → 04 → 05 → 06`
+   (06 only needs the two final parquet files from 02_1/02_2.)
+3. Raw data are fetched through `statsbombpy` (open data) and `openplay`; intermediate files go to `data/interim`, final modelling datasets to `data/processed`. Event caches are reused when present.
+4. Figures for the report are written by NB03/NB04 to `results/figures/` (PDF + PNG); the noise-floor figure by NB03b.
 
----
+Seeds are fixed (`RANDOM_SEED = 2026`). NB05 re-fits the models and asserts that its predictions reproduce NB03's out-of-fold predictions.
 
-## Target
+## Main findings (as reported in the notebooks)
 
-The primary target is **future attacking performance**, rather than an attempt to measure overall football talent.
+- **RQ1.** More female data did not consistently lower error: LightGBM MAE 0.149 (0%) → 0.154 (100%); Ridge/OLS ≈ 0.138–0.140 and stable. H1 is not supported as a general effect. H1 persistence (MAE 0.145, Spearman 0.602) is a strong benchmark that LightGBM does not beat.
+- **RQ2.** Ranking quality (NDCG@10%/20%) does not improve systematically with female share. Shortlist overlap with the 0% shortlist falls (LightGBM top-10% Jaccard 0.54 → 0.31), but `03b_noise_floor` shows that two independent 0% draws overlap only 0.36 (LightGBM) / 0.62 (OLS, Ridge) at the top 10%, so no excess change is detectable there. At the top 20% a small excess change appears at high female shares (≈0.06 LightGBM, ≈0.10 OLS/Ridge at 100%). LightGBM shortlists are unstable even at constant composition.
+- **RQ3.** The gender-aware pooled LightGBM is marginally worse than the blind one (ΔMAE +0.0011, ΔSpearman −0.0035); H3 is not supported.
+- **Domain shift.** A domain classifier reaches AUC ≈ 0.61 (logistic) / 0.63 (LightGBM): modest but detectable separability.
 
-The intended primary proxy is:
+## Limitations
 
-```text
-(xG + xA) / 90
-```
-
-measured during the second half of the season.
-
-This metric captures attacking production through both shot quality and chance creation.
-
-It does not represent overall talent and does not directly capture defensive contribution, off-ball behaviour, physical potential, tactical context, leadership, or future development potential.
-
----
-
-## Initial Player Population
-
-The main analysis will focus on comparable attacking and midfield roles, such as:
-
-- Forwards
-- Attacking midfielders
-- Midfielders
-
-Goalkeepers will be excluded, and defenders will initially remain outside the main experiment because the outcome is based on attacking production.
-
----
-
-## Data Audit
-
-Before modelling, a data audit will determine whether players have sufficient playing time in both halves of the season.
-
-Candidate minimum playing-time thresholds are:
-
-```text
-300 minutes per half
-450 minutes per half
-600 minutes per half
-```
-
-The final threshold will be selected based on the trade-off between sample size and statistical stability.
-
----
-
-## Experimental Design
-
-Training datasets will contain progressively different levels of female representation.
-
-A tentative design is:
-
-```text
-0% female
-10% female
-25% female
-50% female
-100% female
-```
-
-Models will be evaluated on the same female test population.
-
-Where possible, the total training-set size will be kept approximately constant so that differences are driven by representation rather than simply by increasing the amount of training data.
-
----
-
-## Evaluation
-
-The project will evaluate three related dimensions.
-
-### Predictive validity
-
-- Mean Absolute Error (MAE)
-- Spearman rank correlation
-
-### Ranking quality
-
-- NDCG@K
-- Precision@K
-- Recall@K
-
-### Scouting shortlist composition
-
-Top-k scouting shortlists generated under different training conditions will be compared to determine whether representation affects which players receive algorithmic priority.
-
-Jaccard similarity may additionally be used to compare shortlist composition across models.
-
----
-
-## Mitigation
-
-A gender-aware pooled model will be explored as a mitigation strategy.
-
-It will be compared with a gender-blind pooled model to investigate whether explicitly allowing the model to account for the training domain improves transfer to female players while still benefiting from the larger male dataset.
-
----
-
-## Explainability
-
-SHAP may be used as a secondary diagnostic analysis when substantial ranking differences are observed.
-
-The aim is to identify differences in feature-attribution patterns associated with major ranking changes.
-
-SHAP values will be interpreted as model attribution patterns and not as causal explanations of player performance.
-
----
-
-## Repository Structure
-
-```text
-data/       Raw, intermediate and processed datasets
-docs/       Research questions, literature notes and methodological decisions
-notebooks/  Experimental notebooks
-src/        Reusable Python code
-results/    Final tables and figures
-```
-
----
-
-## Current Project Stage
-
-**Step 3 — Data Audit**
-
-Current objectives:
-
-```text
-Load the five women's leagues
-        ↓
-Order matches chronologically
-        ↓
-Create first-half / second-half splits
-        ↓
-Calculate player minutes in both periods
-        ↓
-Group player positions
-        ↓
-Evaluate 300 / 450 / 600 minute thresholds
-        ↓
-Select the final study population
-```
-
----
-
-## Responsible AI Perspective
-
-The study does not assume that models trained predominantly on male football are inherently biased or unsuitable for women's football.
-
-Instead, it empirically audits whether patterns learned from male-dominated data transfer reliably to female players.
-
-Particular attention is given to ranking decisions because scouting systems can act as mechanisms for allocating limited human attention. Even small differences in aggregate predictive performance may therefore produce meaningful differences in which players appear in a scouting shortlist.
-
----
-
-## Reproducibility
-
-Random seeds, model configurations, data-selection rules and experimental conditions will be documented throughout the project.
-
-Processed datasets and derived results will be generated through reproducible scripts whenever possible.
+Gender and data provider are perfectly confounded (different xG models and position taxonomies); results describe male/openplay → female/StatsBomb transfer, not a pure gender effect. NWSL uses the 2023 calendar-year season. Eligibility requires ≥450 minutes in H2 (survivorship). The repeated-CV bootstrap intervals reuse the same 177 players and are not population-level confidence intervals. Hyperparameters were fixed, not tuned. Case studies are illustrative extremes. Nothing here establishes causality, fairness, or real recruitment outcomes.

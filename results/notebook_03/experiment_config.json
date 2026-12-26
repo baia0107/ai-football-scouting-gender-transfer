@@ -1,0 +1,37 @@
+{
+  "random_seed": 2026,
+  "dataset_sha256": {
+    "female": "a34c2eb16814b0851f4661ddae7c24467a02cdde84b3c3e1876de29b61243010",
+    "male": "f19d8e7a24aba3235ffae263970594fcbead377b0a48f7ff5120c05b30a33e80"
+  },
+  "n_splits": 5,
+  "n_repeats": 10,
+  "n_train_main": 140,
+  "female_n": 177,
+  "male_n": 328,
+  "representation_levels": [
+    0.0,
+    0.1,
+    0.25,
+    0.5,
+    0.75,
+    1.0
+  ],
+  "final_features": [
+    "shots_per90",
+    "xG_per90",
+    "shots_on_target_per90",
+    "xA_per90",
+    "key_passes_per90",
+    "passes_into_final_third_per90",
+    "passes_into_penalty_area_per90",
+    "successful_dribbles_per90"
+  ],
+  "target": "target_xG_xA_per90",
+  "primary_model": "LightGBM",
+  "linear_comparators": [
+    "LinearRegression",
+    "Ridge"
+  ],
+  "female_only_evaluation": true
+}
