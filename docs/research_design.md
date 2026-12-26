@@ -1,10 +1,5 @@
 # Research Design and Experimental Protocol
 
-**Project:** Scouted by Men's Standards? Female Representation and Gender Transfer in AI-Assisted Football Scouting  
-**Author:** Leonor Baía  
-**Course:** AI & Society — University of Porto  
-**Status:** Final, as implemented (26 December 2026)
-
 This document describes the implemented study, including refinements introduced during the project. It is not a preregistration. The [decision log](decisions_log.md) distinguishes initial design choices, data-driven decisions and follow-up analyses. The notebooks define the executable protocol; the report provides scientific interpretation.
 
 ## 1. Research problem and objectives

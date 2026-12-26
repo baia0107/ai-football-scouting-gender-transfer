@@ -1,10 +1,6 @@
 # Methodological Decision Log
 
-**Project:** Scouted by Men's Standards? Female Representation and Gender Transfer in AI-Assisted Football Scouting  
-**Author:** Leonor Baía  
-**Status:** Consolidated record — 26 December 2026
-
-This log documents the decisions evidenced by the notebooks and the report. It is a retrospective reconstruction, not a contemporaneous diary or a preregistration. Exact decision dates are not assigned where they were not recorded. The [research design](research_design.md) describes the final operational protocol.
+This log documents the decisions evidenced by the notebooks and the report. It is a retrospective reconstruction. The [research design](research_design.md) describes the final operational protocol.
 
 ## 1. Scope and data preparation
 

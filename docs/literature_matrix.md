@@ -1,9 +1,5 @@
 # Literature Matrix
 
-**Project:** Scouted by Men's Standards? Female Representation and Gender Transfer in AI-Assisted Football Scouting  
-**Author:** Leonor Baía  
-**Status:** Consolidated from the report's Background and Related Work (26 December 2026)
-
 ## 1. Purpose and scope
 
 The following matrix organises the eight references used in the report by their relevance to the research problem, experimental methodology and Responsible AI interpretation. It is a synthesis of the literature as discussed in the supplied manuscript, not a new systematic review or an independent bibliographic verification.
